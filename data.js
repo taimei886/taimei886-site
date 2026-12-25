@@ -232,6 +232,96 @@ window.TAIMEI_ARCHIVE.WORKS = [
     objktUrl: "https://objkt.com/tokens/KT1VTYatCWzec7r47EPaFRjdfg1cwB2RFnVx/32"
   },
   {
+    id: "small-talk",
+    series: "broken-pixel",
+    seriesLabel: { en: "Broken Pixel Reading Room", zh: "破碎像素閱讀室" },
+    title: { en: "Small Talk", zh: "Small Talk" },
+    year: "2026",
+    type: "video",
+    src: "media/loop-small-talk.mp4",
+    aspect: "landscape",
+    ratio: 1.5,
+    featured: true,
+    medium: { en: "Motion · Processing 4 & Glitch Temple · 1200 × 800, ed. 6 (#148)", zh: "動態 · Processing 4 與 Glitch Temple · 1200 × 800，版數 6（#148）" },
+    note: {
+      en: "Two quiet figures in pitch black, geometric symbols flickering in their hair while pixel static boils across the table between them.",
+      zh: "漆黑裡靜坐對話的兩位女子，幾何符號在髮間閃爍，桌面上翻湧著細碎的像素雜訊。"
+    },
+    objktUrl: "https://objkt.com/tokens/KT1EcCZ6sD2fHp2sHDC6VMenc8ybeXNZWedU/148"
+  },
+  {
+    id: "1936-2026",
+    series: "glitch-narrative",
+    seriesLabel: { en: "Algorithm Victims Ruin Art History", zh: "Algorithm Victims Ruin Art History" },
+    title: { en: "1936-2026", zh: "1936-2026" },
+    year: "2026",
+    type: "video",
+    src: "media/loop-1936-2026.mp4",
+    aspect: "landscape",
+    ratio: 1.5,
+    featured: true,
+    medium: { en: "After Chen Chin's Applying Makeup (1936) · Processing & AI · 1800 × 1200, ed. 13 (#27)", zh: "致敬陳進《化粧》（1936）· Processing 與 AI · 1800 × 1200，版數 13（#27）" },
+    note: {
+      en: "Ninety years after Chen Chin's 1936 painting Applying Makeup (化粧), reinterpreted through Processing halftone and pixel sorting: women are no longer being sorted—this time, women hold the power to sort and decide.",
+      zh: "九十年後以 Processing 半色調與像素排序重釋陳進 1936 年名作《化粧》：女性不再是被系統篩選的對象，這一次，由台灣女性掌握排序與決定的主導權。"
+    },
+    objktUrl: "https://objkt.com/tokens/KT1QwwPAJEhXryd1JRA3mP1Tf34jyxnCfaAp/27"
+  },
+  {
+    id: "silk-gorge",
+    series: "glitch-temple",
+    seriesLabel: { en: "PERMANENT", zh: "PERMANENT" },
+    title: { en: "Silk Gorge", zh: "Silk Gorge" },
+    year: "2026",
+    type: "video",
+    src: "media/loop-silk-gorge.mp4",
+    aspect: "portrait",
+    ratio: 0.6667,
+    featured: true,
+    medium: { en: "Motion · Processing 4 & Glitch Temple · 1200 × 1800, 1/1 (#286)", zh: "動態 · Processing 4 與 Glitch Temple · 1200 × 1800，1/1（#286）" },
+    note: {
+      en: "144-frame generative glitch animation built in Processing 4 via Glitch Temple.",
+      zh: "透過 Glitch Temple 與 Processing 4 生成的 144 幀動態故障作品。"
+    },
+    objktUrl: "https://objkt.com/tokens/KT1FYCpBuouzkRScrs265RsNDJS4PehNm7Bz/286"
+  },
+  {
+    id: "every-window",
+    series: "broken-pixel",
+    seriesLabel: { en: "ZERO DAY", zh: "ZERO DAY" },
+    title: { en: "Every Window I Opened to Get Here", zh: "Every Window I Opened to Get Here" },
+    year: "2026",
+    type: "image",
+    src: "media/every-window.webp",
+    aspect: "landscape",
+    ratio: 1.5,
+    featured: true,
+    medium: { en: "ZERO DAY · 6000 × 4000 px, ed. 21 (#13)", zh: "ZERO DAY · 6000 × 4000 px，版數 21（#13）" },
+    note: {
+      en: "My desktop is the real world leaking through.",
+      zh: "我的桌面，是現實世界滲透進來的地方。"
+    },
+    objktUrl: "https://objkt.com/tokens/KT1KUhsNNnZSWUuNJiUC8q7VSwkKsDrEpXhu/13"
+  },
+  {
+    id: "salt-on-the-tongue",
+    series: "broken-pixel",
+    seriesLabel: { en: "Error Terrain", zh: "Error Terrain" },
+    title: { en: "Salt on the tongue", zh: "Salt on the tongue" },
+    year: "2026",
+    type: "image",
+    src: "media/salt-on-the-tongue.webp",
+    aspect: "landscape",
+    ratio: 1.5,
+    featured: true,
+    medium: { en: "Sicao Green Tunnel (Tainan) & Processing · 6000 × 4000 px, ed. 15 (#34)", zh: "台南四草綠色隧道攝影與 Processing · 6000 × 4000 px，版數 15（#34）" },
+    note: {
+      en: "In the original frame, time is frozen in the slow patient crawl of a mangrove forest. I accelerated the cycle of growth and collapse through code—a centuries time lapse of Sicao Green Tunnel in Tainan.",
+      zh: "以台南四草綠色隧道紅樹林為原片，透過程式碼加速生長與崩塌的循環——一段跨越數百年的紅樹林縮時。"
+    },
+    objktUrl: "https://objkt.com/tokens/KT1GgC9Nis15vwZ37H9jLDMMSQKJvhy94LFi/34"
+  },
+  {
     id: "keep-monkey-out",
     series: "glitch-temple",
     seriesLabel: { en: "Glitch Temple", zh: "故障神廟" },
