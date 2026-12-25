@@ -213,6 +213,24 @@ window.TAIMEI_ARCHIVE.WORKS = [
     objktUrl: "https://objkt.com/tokens/KT1VTYatCWzec7r47EPaFRjdfg1cwB2RFnVx/37"
   },
   {
+    id: "face-data-deleting",
+    series: "glitch-narrative",
+    seriesLabel: { en: "Glitch Narrative", zh: "渾沌敘事" },
+    title: { en: "My face is just data that hasn't finished deleting yet", zh: "我的臉只是還沒刪完的資料" },
+    year: "2025",
+    type: "image",
+    src: "media/face-data-deleting.webp",
+    aspect: "portrait",
+    ratio: 0.6667,
+    featured: true,
+    medium: { en: "Digital photograph, Processing, Illustrator · 4000 × 6000 px · 1/1 (#31)", zh: "數位攝影、Processing、Illustrator · 4000 × 6000 px · 1/1（#31）" },
+    note: {
+      en: "A memento mori for the information age. The lifecycle of a quantified self, from scannable product to corrupted data.",
+      zh: "資訊時代的死亡提醒（Memento Mori）。一個被量化的自我，從可掃描的商品一步步退成損毀資料的生命週期。"
+    },
+    objktUrl: "https://objkt.com/tokens/KT1VTYatCWzec7r47EPaFRjdfg1cwB2RFnVx/31"
+  },
+  {
     id: "crooked-character",
     series: "typo",
     seriesLabel: { en: "Typo", zh: "Typo 寫字而已" },
