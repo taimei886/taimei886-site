@@ -302,6 +302,17 @@ function updateThemeUI() {
 function updateLangUI() {
   document.documentElement.lang = state.lang === "zh" ? "zh-Hant" : "en";
   $("#lang-toggle").textContent = state.lang === "en" ? "繁中" : "EN";
+  const zh = state.lang === "zh";
+  const sfEye = $("#series-feature-eyebrow");
+  if (sfEye) sfEye.textContent = zh ? "迷你系列專文" : "MINI-SERIES ESSAY";
+  const sfDesc = $("#series-feature-desc");
+  if (sfDesc) {
+    sfDesc.textContent = zh
+      ? "完整中英文創作自述、原始證件照起點、六件核心完成作品（#21—#26）與延伸研究。"
+      : "Full bilingual statement, origin ID photograph, all six finished works (#21—#26), and process studies.";
+  }
+  const sfCta = $("#series-feature-cta");
+  if (sfCta) sfCta.textContent = zh ? "進入系列專文 →" : "Open mini-series post →";
 }
 
 function renderAll() {

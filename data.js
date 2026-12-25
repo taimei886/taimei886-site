@@ -237,16 +237,34 @@ window.TAIMEI_ARCHIVE.WORKS = [
     title: { en: "The Void Sanctuary", zh: "空隙庇護所" },
     year: "2025",
     type: "image",
-    src: "media/void-sanctuary-portrait.webp",
+    src: "media/vs-21-void-sanctuary.webp",
     aspect: "square",
     ratio: 1.0,
     featured: true,
-    medium: { en: "ID photograph & 1-bit dithering in Processing · 6000 × 6000 px · 1/1 (#21)", zh: "證件照與 Processing 單色像素抖動 · 6000 × 6000 px · 1/1（#21）" },
+    medium: { en: "ID photograph & Processing · 6000 × 6000 px · 1/1 (#21)", zh: "證件照與 Processing · 6000 × 6000 px · 1/1（#21）" },
     note: {
-      en: "Anchor work of The Void Sanctuary series, sparked by the Eight Worldly Dharmas commission (Absurdiety). The standardized state ID photo decompressed into an open 1-bit pixel field.",
-      zh: "《空隙庇護所》系列核心作品，源起於八風（Absurdiety）委託創作。將標準證件照解壓縮為開放的單色像素場域。"
+      en: "Opening work of the six-piece Void Sanctuary mini-series, sparked by the Eight Worldly Dharmas commission (Absurdiety).",
+      zh: "六件組《空隙庇護所》迷你系列首件作品，源起於八風（Absurdiety）委託創作。"
     },
     objktUrl: "https://objkt.com/tokens/KT1VTYatCWzec7r47EPaFRjdfg1cwB2RFnVx/21"
+  },
+  {
+    id: "void-sanctuary-1bit-study",
+    series: "glitch-narrative",
+    seriesLabel: { en: "Glitch Narrative", zh: "渾沌敘事" },
+    title: { en: "The Void Sanctuary — 1-Bit Portrait Study", zh: "空隙庇護所 — 單色肖像研究" },
+    year: "2025",
+    type: "image",
+    src: "media/void-sanctuary-portrait.webp",
+    aspect: "square",
+    ratio: 1.0,
+    featured: false,
+    medium: { en: "ID photograph & 1-bit dithering in Processing · Process study", zh: "證件照與 Processing 單色抖動 · 研究稿" },
+    note: {
+      en: "The standardized state ID photo decompressed into an open 1-bit pixel field.",
+      zh: "將標準證件照解壓縮為開放的單色像素場域。"
+    },
+    objktUrl: "https://objkt.com/collections/KT1VTYatCWzec7r47EPaFRjdfg1cwB2RFnVx"
   },
   {
     id: "not-screaming-just-rendering",

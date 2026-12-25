@@ -1,0 +1,556 @@
+<!doctype html>
+<html lang="en" data-theme="gallery" data-font="serif">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>The Void Sanctuary (空隙庇護所) — TAI MEI 台妹</title>
+  <meta name="description" content="The Void Sanctuary — six-piece mini-series and bilingual artist statement by Tai Mei (台妹). Decompressing the standardized ID photograph in Processing." />
+  <link rel="canonical" href="https://taimei886.tw/void-sanctuary" />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://taimei886.tw/void-sanctuary" />
+  <meta property="og:title" content="The Void Sanctuary (空隙庇護所) — TAI MEI 台妹" />
+  <meta property="og:description" content="Begin in the space between the pixel and the ID photo. Six-piece mini-series and bilingual essay by Tai Mei." />
+  <meta property="og:image" content="https://taimei886.tw/media/vs-21-void-sanctuary.webp" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/png" href="media/taimei-seal.png" />
+  <link rel="apple-touch-icon" href="media/taimei-seal.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,500;1,400&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Noto+Sans+TC:wght@400;500&family=Noto+Serif+TC:wght@500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .post-back {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      text-decoration: none;
+      color: var(--muted);
+      padding: 6px 0;
+      margin-bottom: 14px;
+      border-bottom: 1px solid transparent;
+    }
+    .post-back:hover { color: var(--vermilion); border-bottom-color: var(--vermilion); }
+
+    .post-hero {
+      padding: 48px 0 42px;
+      border-bottom: 1px solid var(--rule);
+    }
+    .post-title {
+      margin: 0 0 8px;
+      font-size: clamp(2.1rem, 4.4vw, 3.2rem);
+      font-weight: 500;
+      line-height: 1.1;
+      letter-spacing: var(--display-track);
+    }
+    .post-zh {
+      font-family: "Noto Serif TC", serif;
+      font-size: 0.62em;
+      font-weight: 500;
+      color: var(--muted);
+      margin-left: 10px;
+    }
+    .post-meta-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 22px;
+      margin: 18px 0 0;
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--muted);
+    }
+
+    .origin-split {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+      gap: 42px;
+      align-items: start;
+      padding: 46px 0;
+      border-bottom: 1px solid var(--rule);
+    }
+    .essay-body p {
+      margin: 0 0 18px;
+      font-size: 1.08rem;
+      line-height: 1.78;
+      color: var(--ink);
+    }
+    .essay-body p.essay-lead {
+      font-size: 1.18rem;
+      line-height: 1.72;
+    }
+    .essay-body p.essay-closing {
+      color: var(--vermilion);
+      font-weight: 500;
+      margin-top: 22px;
+    }
+
+    .origin-pair {
+      position: sticky;
+      top: 32px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+    .origin-card {
+      margin: 0;
+      border: 1px solid var(--rule);
+      padding: 12px;
+      background: var(--surface);
+    }
+    .origin-card button {
+      display: block;
+      width: 100%;
+      padding: 0;
+      text-align: left;
+    }
+    .origin-card img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .origin-cap {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10px;
+      margin-top: 9px;
+      font-family: var(--font-mono);
+      font-size: 0.69rem;
+      color: var(--muted);
+    }
+
+    .vs-section {
+      padding: 48px 0;
+      border-bottom: 1px solid var(--rule);
+    }
+    .vs-grid-6 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 28px 22px;
+      margin-top: 24px;
+    }
+    .vs-grid-4 {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 24px 20px;
+      margin-top: 24px;
+      align-items: end;
+    }
+    .vs-item {
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .vs-trigger {
+      display: block;
+      width: 100%;
+      padding: 0;
+      overflow: hidden;
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      position: relative;
+    }
+    .vs-trigger img, .vs-trigger video {
+      width: 100%;
+      height: auto;
+      display: block;
+      transition: transform 240ms ease;
+    }
+    .vs-trigger:hover img, .vs-trigger:hover video {
+      transform: scale(1.018);
+    }
+    .vs-meta-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+    }
+    .vs-title {
+      font-size: 0.98rem;
+      font-weight: 500;
+      line-height: 1.3;
+    }
+    .vs-num {
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      color: var(--vermilion);
+      flex-shrink: 0;
+    }
+    .vs-sub {
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .vs-sub a {
+      text-decoration: none;
+      border-bottom: 1px solid var(--rule-strong);
+    }
+    .vs-sub a:hover { color: var(--vermilion); border-bottom-color: var(--vermilion); }
+
+    @media (max-width: 980px) {
+      .origin-split { grid-template-columns: 1fr; gap: 32px; }
+      .origin-pair { position: static; flex-direction: row; }
+      .origin-card { flex: 1; }
+      .vs-grid-6 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .vs-grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 560px) {
+      .origin-pair { flex-direction: column; }
+      .vs-grid-6, .vs-grid-4 { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <aside class="rail" aria-label="Archive navigation">
+      <div class="rail-brand">
+        <a href="index.html" class="brand-lockup">
+          <img src="media/taimei-seal.png" alt="Tai Mei vermilion seal" class="brand-seal" width="38" height="38" />
+          <div>
+            <div class="brand-title">TAI MEI <span class="brand-zh">台妹</span></div>
+            <div class="brand-tagline">La Tai Mei, La Resistance</div>
+          </div>
+        </a>
+      </div>
+
+      <nav class="rail-nav" aria-label="Series sections">
+        <a href="index.html" class="nav-link"><span class="nav-code">←</span><span id="nav-home-lbl">Full Archive</span></a>
+        <a href="#statement" class="nav-link is-active"><span class="nav-code">01</span><span id="nav-stmt-lbl">Statement</span></a>
+        <a href="#core-series" class="nav-link"><span class="nav-code">02</span><span id="nav-core-lbl">6 Core Works</span></a>
+        <a href="#offshoots" class="nav-link"><span class="nav-code">03</span><span id="nav-off-lbl">Offshoots</span></a>
+      </nav>
+
+      <div class="rail-controls">
+        <button type="button" id="lang-toggle" class="ctrl-btn" aria-label="Switch language">繁中</button>
+        <div class="theme-swatches" role="group" aria-label="Color theme">
+          <button type="button" class="swatch-btn is-active" data-theme-pick="gallery" title="Gallery White · 白牆" aria-label="Gallery White theme"><span class="swatch-dot" style="background:#fafaf9"></span></button>
+          <button type="button" class="swatch-btn" data-theme-pick="darkroom" title="Darkroom · 暗房" aria-label="Darkroom theme"><span class="swatch-dot" style="background:#0e1013"></span></button>
+        </div>
+      </div>
+
+      <div class="rail-meta">
+        <div class="meta-line"><span>SERIES</span><span>2025—2026</span></div>
+        <div class="meta-line"><span>OBJKT</span><a href="https://objkt.com/collections/KT1VTYatCWzec7r47EPaFRjdfg1cwB2RFnVx" target="_blank" rel="noreferrer">Glitch Narrative ↗</a></div>
+      </div>
+    </aside>
+
+    <main class="stage">
+      <header class="post-hero">
+        <a href="index.html#works" class="post-back" id="back-link">← Back to Selected Works</a>
+        <p class="eyebrow">MINI-SERIES · GLITCH NARRATIVE · 2025</p>
+        <h1 class="post-title">The Void Sanctuary <span class="post-zh">空隙庇護所</span></h1>
+        <div class="post-meta-strip">
+          <span>6 CORE WORKS (#21—#26)</span>
+          <span>6000 × 6000 PX · PROCESSING</span>
+          <span id="origin-tag">SPARKED BY THE EIGHT WORLDLY DHARMAS COMMISSION (ABSURDIETY)</span>
+        </div>
+      </header>
+
+      <section id="statement" class="origin-split">
+        <article class="essay-body" id="essay-body"></article>
+        <aside class="origin-pair">
+          <figure class="origin-card">
+            <button type="button" data-open-idx="6" aria-label="Inspect Standardized ID Photo">
+              <img src="media/void-sanctuary-id-source.webp" alt="Standardized Taiwanese ID photograph — source frame" />
+            </button>
+            <figcaption class="origin-cap">
+              <span id="cap-id">Source · Standardized ID Photo</span>
+              <span>00</span>
+            </figcaption>
+          </figure>
+          <figure class="origin-card">
+            <button type="button" data-open-idx="7" aria-label="Inspect 1-Bit Portrait Study">
+              <img src="media/void-sanctuary-portrait.webp" alt="1-bit dithered self-portrait study from The Void Sanctuary" class="pixel-crisp" />
+            </button>
+            <figcaption class="origin-cap">
+              <span id="cap-1bit">Decompression · 1-Bit Portrait Study</span>
+              <span>01</span>
+            </figcaption>
+          </figure>
+        </aside>
+      </section>
+
+      <section id="core-series" class="vs-section">
+        <header class="band-head">
+          <div>
+            <p class="eyebrow">02 / CORE MINI-SERIES</p>
+            <h2 class="section-title" id="core-heading">The Six Finished Works (#21—#26)</h2>
+          </div>
+          <p class="band-hint" id="core-hint">Click any piece to inspect full screen or open the pixel loupe.</p>
+        </header>
+        <div class="vs-grid-6" id="vs-grid-6"></div>
+      </section>
+
+      <section id="offshoots" class="vs-section" style="border-bottom:0;">
+        <header class="band-head">
+          <div>
+            <p class="eyebrow">03 / CONTINUATIONS &amp; STUDIES</p>
+            <h2 class="section-title" id="off-heading">After The Void Sanctuary</h2>
+          </div>
+          <p class="band-hint" id="off-hint">Later works built from the same ID-photo decompression pipeline (2025—2026).</p>
+        </header>
+        <div class="vs-grid-4" id="vs-grid-4"></div>
+
+        <footer class="colophon" style="margin-top:48px;">
+          <span>TAI MEI · 台妹 · The Void Sanctuary</span>
+          <a href="index.html" style="text-decoration:none;">taimei886.tw ←</a>
+        </footer>
+      </section>
+    </main>
+  </div>
+
+  <!-- Fullscreen Archival Lightbox + Pixel Loupe -->
+  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-labelledby="lb-title">
+    <div class="lb-topbar">
+      <div class="lb-counter" id="lb-counter">01 / 12</div>
+      <div class="lb-actions">
+        <button type="button" class="lb-btn" id="lb-loupe-btn">Pixel loupe</button>
+        <a class="lb-btn" id="lb-objkt-link" href="#" target="_blank" rel="noreferrer" hidden>View on Objkt ↗</a>
+        <button type="button" class="lb-btn lb-nav-btn" id="lb-prev" aria-label="Previous work">←</button>
+        <button type="button" class="lb-btn lb-nav-btn" id="lb-next" aria-label="Next work">→</button>
+        <button type="button" class="lb-btn lb-close" id="lb-close" aria-label="Close viewer">✕</button>
+      </div>
+    </div>
+    <div class="lb-viewport" id="lb-viewport">
+      <div class="lb-media-wrap" id="lb-media-wrap"></div>
+      <div class="lb-loupe" id="lb-loupe" hidden aria-hidden="true"></div>
+    </div>
+    <div class="lb-footer">
+      <div class="lb-title-row">
+        <h3 class="lb-title" id="lb-title"></h3>
+        <span class="lb-meta" id="lb-meta"></span>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const ESSAY = {
+      en: [
+        'Begin in the space between the pixel and the ID photo. The photo is a closed system demanding passive acceptance, an attempt at a perfect transmission of "me" with zero ambiguity. The pixel is a particle of infinite potential. I use one to liberate the other.',
+        'I see the glitch not as an act of corruption, but as an act of translation. It is un-breaking. In the void it creates, I find sanctuary.',
+        "The standardized photo is the true interruption—a violent compression of a complex reality. My work seeks to decompress this reality, revealing the shattered, pixelated truth the ‘standard’ image was designed to conceal.",
+        'This is an act not of breaking, but of un-breaking. This is what it looks like to be rendered through your own eyes, not the eyes of the state.',
+        "This personal act mirrors a larger one: the daily, paradoxical reality of Taiwan. Our existence is a glitch in the world's geopolitical code. We exist in the ambiguity of the void, where the personal becomes the political, and the political becomes the pixel.",
+        'It is a terrifying position that has become the source of our cultural energy, our democracy, and a unique, resilient beauty.',
+        'My work is not political by choice, but by context. A glitch does not choose to break the system; its existence is an un-chosen critique, and the politics are imposed upon it by the system that declares it an error.',
+        'When a viewer says, "I don\'t see the politics," they reveal the seamlessness of their own reality. To see the politics, they must first acknowledge the system that makes my simple existence a political act.',
+        'My work is born of this reality. It is not political because it carries a slogan, but because its very existence is an inconvenient truth. The fact that it shouldn\'t be political is what makes its existence vital. We exist; therefore, it is.',
+        'This is the fantastic paradox: creating art that celebrates the vibrant life within glitch.'
+      ],
+      zh: [
+        '始於像素與證件照之間的那片空間。證件照是一個要求你被動接受的封閉系統，它試圖完美地傳達「我」這個概念，不留一絲模糊。而像素，則是具有無限潛能的粒子。我用其中一個，去解放另一個。',
+        '我視「故障 (glitch)」為一種轉譯，而非一種崩壞。它是一種解構還原。在 Glitch 所創造的空隙中，我找到了庇護所。',
+        '標準化的證件照，才是真正的干擾——一種對複雜現實的暴力壓縮。我的作品試圖解壓縮這個現實，揭示出「標準」圖像旨在隱藏的、那破碎且像素化的真相。這並非破壞，而是一種解構還原。這就是透過自己的雙眼，而非國家的視角，來成像的模樣。',
+        '此個人創作，也映照著一個更大的現實：台灣每日身處的、充滿矛盾的現實。我們的存在，就是世界地緣政治代碼中的一個 glitch。我們存在於那片模糊的空隙之中，在那裡，個人之事已成政治之事，而政治之事已化為像素。這是一個令人恐懼的處境，卻也成為我們文化能量、我們的民主，以及一種獨特而堅韌之美的根源。',
+        '我的作品並非出於選擇而政治化，而是其身處的脈絡使然。一個 glitch 不會選擇去破壞系統；它的存在本身，就是一種身不由己的批判，而政治性是由那個將它定義為「錯誤」的系統所強加的。當觀者說「我看不出其中有什麼政治性」，他們正揭示了自身現實的無縫與安逸。若要看見其中的政治，他們必須先意識到，正是那個系統，使我單純的存在，都成為一種政治行為。',
+        '我的作品誕生於此一現實。它之所以具政治性，並非因為它承載了什麼口號，而是因為它的存在本身，就是一個令人感到不適的真相。它本不應具有政治性，這個事實，反而使其存在至關重要。',
+        '我們存在，故成立。',
+        '這就是那奇妙的矛盾：glitch 之中的蓬勃生命力。'
+      ]
+    };
+
+    const CORE_WORKS = [
+      { id: "21", title: { en: "The Void Sanctuary", zh: "空隙庇護所" }, edition: "1/1", year: "2025", src: "media/vs-21-void-sanctuary.webp", type: "image", url: "https://objkt.com/tokens/KT1VTYatCWzec7r47EPaFRjdfg1cwB2RFnVx/21" },
+      { id: "22", title: { en: "The Persistent Form", zh: "持續的形" }, edition: "ed. 50", year: "2025", src: "media/vs-22-persistent-form.webp", type: "image", url: "https://objkt.com/tokens/KT1VTYatCWzec7r47EPaFRjdfg1cwB2RFnVx/22" },
+      { id: "23", title: { en: "Paradox", zh: "Paradox" }, edition: "FU:BAR 2k26", year: "2025", src: "media/paradox.webp", type: "image", url: "https://objkt.com/tokens/KT1VTYatCWzec7r47EPaFRjdfg1cwB2RFnVx/23" },
+      { id: "24", title: { en: "Contact Sheet", zh: "印樣" }, edition: "6000×6000", year: "2025", src: "media/vs-24-contact-sheet.webp", type: "image", url: "https://objkt.com/tokens/KT1VTYatCWzec7r47EPaFRjdfg1cwB2RFnVx/24" },
+      { id: "25", title: { en: "Infinite Recursion", zh: "無限遞迴" }, edition: "6000×6000", year: "2025", src: "media/vs-25-infinite-recursion.webp", type: "image", url: "https://objkt.com/tokens/KT1VTYatCWzec7r47EPaFRjdfg1cwB2RFnVx/25" },
+      { id: "26", title: { en: "State of Being", zh: "存在狀態" }, edition: "ed. 25", year: "2025", src: "media/vs-26-state-of-being.webp", type: "image", url: "https://objkt.com/tokens/KT1VTYatCWzec7r47EPaFRjdfg1cwB2RFnVx/26" }
+    ];
+
+    const ORIGIN_ITEMS = [
+      { id: "00", title: { en: "Standardized ID Photo (Source)", zh: "標準證件照（原始母片）" }, edition: "Source", year: "2025", src: "media/void-sanctuary-id-source.webp", type: "image", url: null },
+      { id: "01", title: { en: "The Void Sanctuary — 1-Bit Portrait Study", zh: "空隙庇護所 — 單色肖像研究" }, edition: "Study", year: "2025", src: "media/void-sanctuary-portrait.webp", type: "image", url: "https://objkt.com/collections/KT1VTYatCWzec7r47EPaFRjdfg1cwB2RFnVx" }
+    ];
+
+    const OFFSHOOTS = [
+      { id: "31", title: { en: "My face is just data that hasn't finished deleting yet", zh: "我的臉只是還沒刪完的資料" }, edition: "1/1", year: "2025", src: "media/face-data-deleting.webp", type: "image", url: "https://objkt.com/tokens/KT1VTYatCWzec7r47EPaFRjdfg1cwB2RFnVx/31" },
+      { id: "32", title: { en: "Not screaming, just rendering", zh: "沒有尖叫，只是在渲染" }, edition: "Loop · ed. 5", year: "2025", src: "media/loop-not-screaming.mp4", type: "video", url: "https://objkt.com/tokens/KT1VTYatCWzec7r47EPaFRjdfg1cwB2RFnVx/32" },
+      { id: "37", title: { en: "Impermanence", zh: "無常" }, edition: "1/1", year: "2026", src: "media/impermanence.webp", type: "image", url: "https://objkt.com/tokens/KT1VTYatCWzec7r47EPaFRjdfg1cwB2RFnVx/37" },
+      { id: "ST", title: { en: "Void Sanctuary — Red Overprint", zh: "空隙庇護所 — 朱紅疊印" }, edition: "Study", year: "2025", src: "media/void-sanctuary-red-matrix.webp", type: "image", url: "https://objkt.com/collections/KT1VTYatCWzec7r47EPaFRjdfg1cwB2RFnVx" }
+    ];
+
+    const ALL_ITEMS = [...CORE_WORKS, ...ORIGIN_ITEMS, ...OFFSHOOTS];
+    const VALID_THEMES = ["gallery", "darkroom"];
+    const state = { lang: "en", theme: "gallery", lbIdx: -1, loupe: false };
+    const $ = (s) => document.querySelector(s);
+
+    function applyTheme() {
+      document.documentElement.dataset.theme = state.theme;
+      document.querySelectorAll(".swatch-btn").forEach((b) => {
+        const a = b.dataset.themePick === state.theme;
+        b.classList.toggle("is-active", a);
+        b.setAttribute("aria-pressed", a ? "true" : "false");
+      });
+    }
+
+    function render() {
+      const zh = state.lang === "zh";
+      document.documentElement.lang = zh ? "zh-Hant" : "en";
+      $("#lang-toggle").textContent = zh ? "EN" : "繁中";
+      $("#nav-home-lbl").textContent = zh ? "完整檔案" : "Full Archive";
+      $("#nav-stmt-lbl").textContent = zh ? "創作自述" : "Statement";
+      $("#nav-core-lbl").textContent = zh ? "六件核心作品" : "6 Core Works";
+      $("#nav-off-lbl").textContent = zh ? "延伸作品" : "Offshoots";
+      $("#back-link").textContent = zh ? "← 返回精選作品" : "← Back to Selected Works";
+      $("#origin-tag").textContent = zh ? "起源於八風（ABSURDIETY）委託創作" : "SPARKED BY THE EIGHT WORLDLY DHARMAS COMMISSION (ABSURDIETY)";
+      $("#cap-id").textContent = zh ? "起點 · 標準證件照" : "Source · Standardized ID Photo";
+      $("#cap-1bit").textContent = zh ? "解壓縮 · 單色像素肖像" : "Decompression · 1-Bit Portrait Study";
+      $("#core-heading").textContent = zh ? "六件核心完成作品（#21—#26）" : "The Six Finished Works (#21—#26)";
+      $("#core-hint").textContent = zh ? "點擊任一作品可全螢幕檢視或開啟像素放大鏡。" : "Click any piece to inspect full screen or open the pixel loupe.";
+      $("#off-heading").textContent = zh ? "系列延伸與研究" : "After The Void Sanctuary";
+      $("#off-hint").textContent = zh ? "從同一組證件照解壓縮脈絡延伸出的後續作品（2025—2026）。" : "Later works built from the same ID-photo decompression pipeline (2025—2026).";
+
+      const paras = ESSAY[state.lang];
+      $("#essay-body").innerHTML = paras.map((p, i) => {
+        const cls = i === 0 ? "essay-lead" : (i === paras.length - 1 ? "essay-closing" : "");
+        return `<p${cls ? ` class="${cls}"` : ""}>${p}</p>`;
+      }).join("");
+
+      $("#vs-grid-6").innerHTML = CORE_WORKS.map((w, i) => `
+        <figure class="vs-item">
+          <button type="button" class="vs-trigger" data-open-idx="${i}" aria-label="Inspect ${w.title[state.lang]}">
+            <img src="${w.src}" alt="${w.title[state.lang]}" class="pixel-crisp" loading="lazy" />
+          </button>
+          <figcaption>
+            <div class="vs-meta-row">
+              <span class="vs-title">${w.title[state.lang]}</span>
+              <span class="vs-num">#${w.id}</span>
+            </div>
+            <div class="vs-sub">
+              <span>${w.year} · ${w.edition}</span>
+              <a href="${w.url}" target="_blank" rel="noreferrer">Objkt ↗</a>
+            </div>
+          </figcaption>
+        </figure>
+      `).join("");
+
+      $("#vs-grid-4").innerHTML = OFFSHOOTS.map((w, i) => {
+        const idx = CORE_WORKS.length + ORIGIN_ITEMS.length + i;
+        const media = w.type === "video"
+          ? `<video src="${w.src}" autoplay loop muted playsinline preload="metadata"></video><span class="media-badge">LOOP</span>`
+          : `<img src="${w.src}" alt="${w.title[state.lang]}" loading="lazy" />`;
+        return `
+          <figure class="vs-item">
+            <button type="button" class="vs-trigger" data-open-idx="${idx}" aria-label="Inspect ${w.title[state.lang]}">${media}</button>
+            <figcaption>
+              <div class="vs-meta-row">
+                <span class="vs-title">${w.title[state.lang]}</span>
+                <span class="vs-num">${w.id === "ST" ? "STUDY" : "#" + w.id}</span>
+              </div>
+              <div class="vs-sub">
+                <span>${w.year} · ${w.edition}</span>
+                ${w.url ? `<a href="${w.url}" target="_blank" rel="noreferrer">Objkt ↗</a>` : ""}
+              </div>
+            </figcaption>
+          </figure>
+        `;
+      }).join("");
+    }
+
+    function openLb(idx) {
+      state.lbIdx = idx;
+      state.loupe = false;
+      $("#lightbox").hidden = false;
+      document.body.style.overflow = "hidden";
+      renderLb();
+    }
+
+    function closeLb() {
+      $("#lightbox").hidden = true;
+      $("#lb-loupe").hidden = true;
+      document.body.style.overflow = "";
+    }
+
+    function renderLb() {
+      const item = ALL_ITEMS[state.lbIdx];
+      if (!item) return;
+      const zh = state.lang === "zh";
+      $("#lb-counter").textContent = `${String(state.lbIdx + 1).padStart(2, "0")} / ${String(ALL_ITEMS.length).padStart(2, "0")}`;
+      $("#lb-title").textContent = item.title[state.lang];
+      $("#lb-meta").textContent = `${item.year} · ${item.edition}`;
+      const wrap = $("#lb-media-wrap");
+      wrap.classList.toggle("loupe-enabled", state.loupe && item.type === "image");
+      if (item.type === "video") {
+        wrap.innerHTML = `<video src="${item.src}" autoplay loop muted playsinline controls></video>`;
+        $("#lb-loupe-btn").hidden = true;
+      } else {
+        wrap.innerHTML = `<img src="${item.src}" alt="${item.title[state.lang]}" id="lb-img" />`;
+        $("#lb-loupe-btn").hidden = false;
+        $("#lb-loupe-btn").textContent = state.loupe ? (zh ? "放大鏡開啟中" : "Loupe active") : (zh ? "像素放大鏡" : "Pixel loupe");
+        $("#lb-loupe-btn").classList.toggle("is-on", state.loupe);
+      }
+      const link = $("#lb-objkt-link");
+      if (item.url) {
+        link.hidden = false;
+        link.href = item.url;
+        link.textContent = (zh ? "前往 Objkt" : "View on Objkt") + " ↗";
+      } else {
+        link.hidden = true;
+      }
+      if (!state.loupe) $("#lb-loupe").hidden = true;
+    }
+
+    document.addEventListener("click", (e) => {
+      const sw = e.target.closest(".swatch-btn");
+      if (sw && VALID_THEMES.includes(sw.dataset.themePick)) {
+        state.theme = sw.dataset.themePick;
+        try { localStorage.setItem("taimei_theme_v2", state.theme); } catch {}
+        applyTheme();
+        return;
+      }
+      if (e.target.id === "lang-toggle") {
+        state.lang = state.lang === "en" ? "zh" : "en";
+        render();
+        return;
+      }
+      const trig = e.target.closest("[data-open-idx]");
+      if (trig) { openLb(Number(trig.dataset.openIdx)); return; }
+      if (e.target.id === "lb-close" || e.target.id === "lb-viewport") { closeLb(); return; }
+      if (e.target.id === "lb-prev") { state.lbIdx = (state.lbIdx - 1 + ALL_ITEMS.length) % ALL_ITEMS.length; state.loupe = false; renderLb(); return; }
+      if (e.target.id === "lb-next") { state.lbIdx = (state.lbIdx + 1) % ALL_ITEMS.length; state.loupe = false; renderLb(); return; }
+      if (e.target.id === "lb-loupe-btn") { state.loupe = !state.loupe; renderLb(); return; }
+    });
+
+    document.addEventListener("mousemove", (e) => {
+      if (!state.loupe || $("#lightbox").hidden) return;
+      const img = $("#lb-img");
+      const loupe = $("#lb-loupe");
+      if (!img) return;
+      const rect = img.getBoundingClientRect();
+      if (e.clientX < rect.left || e.clientX > rect.right || e.clientY < rect.top || e.clientY > rect.bottom) {
+        loupe.hidden = true;
+        return;
+      }
+      loupe.hidden = false;
+      const zoom = 3.5;
+      const rx = (e.clientX - rect.left) / rect.width;
+      const ry = (e.clientY - rect.top) / rect.height;
+      loupe.style.left = `${e.clientX - 105}px`;
+      loupe.style.top = `${e.clientY - 105}px`;
+      loupe.style.backgroundImage = `url("${img.src}")`;
+      loupe.style.backgroundSize = `${rect.width * zoom}px ${rect.height * zoom}px`;
+      loupe.style.backgroundPosition = `${-(rx * rect.width * zoom - 105)}px ${-(ry * rect.height * zoom - 105)}px`;
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if ($("#lightbox").hidden) return;
+      if (e.key === "Escape") closeLb();
+      if (e.key === "ArrowLeft") { state.lbIdx = (state.lbIdx - 1 + ALL_ITEMS.length) % ALL_ITEMS.length; state.loupe = false; renderLb(); }
+      if (e.key === "ArrowRight") { state.lbIdx = (state.lbIdx + 1) % ALL_ITEMS.length; state.loupe = false; renderLb(); }
+    });
+
+    try {
+      const saved = localStorage.getItem("taimei_theme_v2");
+      if (saved && VALID_THEMES.includes(saved)) state.theme = saved;
+    } catch {}
+    applyTheme();
+    render();
+  </script>
+</body>
+</html>
