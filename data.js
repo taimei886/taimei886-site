@@ -341,6 +341,27 @@ window.TAIMEI_ARCHIVE.WORKS = [
     objktUrl: "https://objkt.com/tokens/KT1G4mz8Jv7PGqQiZM38g6AaRVziZ6ydM8FJ/1"
   },
   {
+    id: "picnic-dress-concrete",
+    series: "glitch-narrative",
+    seriesLabel: { en: "Glitch Narrative", zh: "渾沌敘事" },
+    title: {
+      en: "There is a specific kind of violence in wearing a picnic dress to a concrete knife fight",
+      zh: "There is a specific kind of violence in wearing a picnic dress to a concrete knife fight"
+    },
+    year: "2025",
+    type: "video",
+    src: "media/loop-urban-whirl-glitch.mp4",
+    aspect: "landscape",
+    ratio: 1.7778,
+    featured: true,
+    medium: { en: "Photograph & Processing pixel-sorting · 1280 × 720 (#33)", zh: "攝影與 Processing 像素排序動態 · 1280 × 720（#33）" },
+    note: {
+      en: "Skatebowl photography fed through GenerateMe's ultimateSort—pink picnic dress cutting straight across concrete and eagle wings.",
+      zh: "以滑板碗池攝影進入 Processing 像素排序動態——粉紅格紋洋裝在水泥與老鷹壁畫間疾馳切過。"
+    },
+    objktUrl: "https://objkt.com/tokens/KT1VTYatCWzec7r47EPaFRjdfg1cwB2RFnVx/33"
+  },
+  {
     id: "photo-urban-whirl",
     series: "photo-origin",
     seriesLabel: { en: "La Tai Mei, La Resistance", zh: "La Tai Mei, La Resistance" },
@@ -350,7 +371,7 @@ window.TAIMEI_ARCHIVE.WORKS = [
     src: "media/photo-urban-whirl.webp",
     aspect: "landscape",
     ratio: 1.4995,
-    featured: true,
+    featured: false,
     medium: { en: "Digital photography · Exhibited at Huashan 1914 (Fragments · Essence · Emerge)", zh: "數位攝影 · 華山 1914《碎念成形》展出" },
     note: {
       en: "Exhibited in Fragments · Essence · Emerge on the Huashan 1914 Elevator LED Wall (Dec 2024 – Jan 2025).",
@@ -542,7 +563,7 @@ window.TAIMEI_ARCHIVE.WORKS = [
     series: "photo-origin",
     seriesLabel: { en: "La Tai Mei, La Resistance", zh: "La Tai Mei, La Resistance" },
     title: { en: "Sisyphus", zh: "Sisyphus" },
-    year: "2024",
+    year: "2022",
     type: "image",
     src: "media/photo-sisyphus.webp",
     aspect: "portrait",
