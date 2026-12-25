@@ -304,15 +304,31 @@ function updateLangUI() {
   $("#lang-toggle").textContent = state.lang === "en" ? "繁中" : "EN";
   const zh = state.lang === "zh";
   const sfEye = $("#series-feature-eyebrow");
-  if (sfEye) sfEye.textContent = zh ? "迷你系列專文" : "MINI-SERIES ESSAY";
+  if (sfEye) sfEye.textContent = zh ? "迷你系列與專文" : "MINI-SERIES & ESSAYS";
   const sfDesc = $("#series-feature-desc");
   if (sfDesc) {
     sfDesc.textContent = zh
       ? "完整中英文創作自述、原始證件照起點、六件核心完成作品（#21—#26）與延伸研究。"
       : "Full bilingual statement, origin ID photograph, all six finished works (#21—#26), and process studies.";
   }
+  const sfCard = $("#series-feature-card");
+  if (sfCard) sfCard.href = zh ? "void-sanctuary.html?lang=zh" : "void-sanctuary.html";
+  const sfTag = $("#series-feature-tag");
+  if (sfTag) sfTag.textContent = zh ? "迷你系列 · 2025" : "MINI-SERIES · 2025";
   const sfCta = $("#series-feature-cta");
   if (sfCta) sfCta.textContent = zh ? "進入系列專文 →" : "Open mini-series post →";
+  const etCard = $("#essay-taimei-card");
+  if (etCard) etCard.href = zh ? "about-tai-mei.html?lang=zh" : "about-tai-mei.html";
+  const etTag = $("#essay-taimei-tag");
+  if (etTag) etTag.textContent = zh ? "專文 · 中英雙語 · 2025 年 5 月" : "ESSAY · EN & 繁中 · MAY 2025";
+  const etDesc = $("#essay-taimei-desc");
+  if (etDesc) {
+    etDesc.textContent = zh
+      ? "我的名字，我的選擇。收錄 Substack 中英文兩篇完整專文：從台客、台妹歷史到台灣意識與自我命名。"
+      : "My Name, My Choice. Both Substack essays on Tai Ke, Tai Mei, Taiwanese Consciousness, and reclaiming the name.";
+  }
+  const etCta = $("#essay-taimei-cta");
+  if (etCta) etCta.textContent = zh ? "閱讀完整專文 →" : "Read bilingual essay →";
 }
 
 function renderAll() {

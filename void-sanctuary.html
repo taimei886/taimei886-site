@@ -223,6 +223,7 @@
         <a href="#statement" class="nav-link is-active"><span class="nav-code">01</span><span id="nav-stmt-lbl">Statement</span></a>
         <a href="#core-series" class="nav-link"><span class="nav-code">02</span><span id="nav-core-lbl">6 Core Works</span></a>
         <a href="#offshoots" class="nav-link"><span class="nav-code">03</span><span id="nav-off-lbl">Offshoots</span></a>
+        <a href="about-tai-mei.html" class="nav-link" id="nav-essay-link"><span class="nav-code">04</span><span id="nav-essay-lbl">About "Tai Mei"</span></a>
       </nav>
 
       <div class="rail-controls">
@@ -398,6 +399,8 @@
       $("#nav-core-lbl").textContent = zh ? "六件核心作品" : "6 Core Works";
       $("#nav-off-lbl").textContent = zh ? "延伸作品" : "Offshoots";
       $("#back-link").textContent = zh ? "← 返回精選作品" : "← Back to Selected Works";
+      $("#nav-essay-lbl").textContent = zh ? "關於「台妹」" : 'About "Tai Mei"';
+      $("#nav-essay-link").href = zh ? "about-tai-mei.html?lang=zh" : "about-tai-mei.html";
       $("#origin-tag").textContent = zh ? "起源於八風（ABSURDIETY）委託創作" : "SPARKED BY THE EIGHT WORLDLY DHARMAS COMMISSION (ABSURDIETY)";
       $("#cap-id").textContent = zh ? "起點 · 標準證件照" : "Source · Standardized ID Photo";
       $("#cap-1bit").textContent = zh ? "解壓縮 · 單色像素肖像" : "Decompression · 1-Bit Portrait Study";
@@ -546,6 +549,8 @@
     });
 
     try {
+      const q = new URLSearchParams(location.search);
+      if (q.get("lang") === "zh") state.lang = "zh";
       const saved = localStorage.getItem("taimei_theme_v2");
       if (saved && VALID_THEMES.includes(saved)) state.theme = saved;
     } catch {}
