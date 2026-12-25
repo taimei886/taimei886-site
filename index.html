@@ -37,7 +37,10 @@
 
       <div class="rail-controls">
         <button type="button" id="lang-toggle" class="ctrl-btn" aria-label="Switch language">繁中</button>
-        <button type="button" id="theme-toggle" class="ctrl-btn" aria-label="Switch lighting mode">Darkroom</button>
+        <div class="theme-swatches" role="group" aria-label="Color theme">
+          <button type="button" class="swatch-btn is-active" data-theme-pick="gallery" title="Gallery White · 白牆" aria-label="Gallery White theme"><span class="swatch-dot" style="background:#fafaf9"></span></button>
+          <button type="button" class="swatch-btn" data-theme-pick="darkroom" title="Darkroom · 暗房" aria-label="Darkroom theme"><span class="swatch-dot" style="background:#0e1013"></span></button>
+        </div>
       </div>
 
       <div class="rail-meta">

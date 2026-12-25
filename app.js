@@ -292,7 +292,11 @@ const VALID_THEMES = ["gallery", "darkroom"];
 
 function updateThemeUI() {
   document.documentElement.dataset.theme = state.theme;
-  $("#theme-toggle").textContent = state.theme === "gallery" ? t().themeDark : t().themeLight;
+  document.querySelectorAll(".swatch-btn").forEach((btn) => {
+    const active = btn.dataset.themePick === state.theme;
+    btn.classList.toggle("is-active", active);
+    btn.setAttribute("aria-pressed", active ? "true" : "false");
+  });
 }
 
 function updateLangUI() {
@@ -446,8 +450,9 @@ document.addEventListener("click", (e) => {
     return;
   }
 
-  if (e.target.id === "theme-toggle") {
-    state.theme = state.theme === "gallery" ? "darkroom" : "gallery";
+  const themeBtn = e.target.closest(".swatch-btn");
+  if (themeBtn && VALID_THEMES.includes(themeBtn.dataset.themePick)) {
+    state.theme = themeBtn.dataset.themePick;
     try { localStorage.setItem("taimei_theme_v2", state.theme); } catch {}
     updateThemeUI();
     return;
