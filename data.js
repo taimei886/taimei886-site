@@ -141,6 +141,24 @@ window.TAIMEI_ARCHIVE.WORKS = [
     objktUrl: "https://objkt.com/tokens/KT1VTYatCWzec7r47EPaFRjdfg1cwB2RFnVx/23"
   },
   {
+    id: "water-still-running",
+    series: "broken-pixel",
+    seriesLabel: { en: "Broken Pixel Reading Room", zh: "破碎像素閱讀室" },
+    title: { en: "Water Still Running", zh: "水還在流" },
+    year: "2026",
+    type: "video",
+    src: "media/loop-water-still-running.mp4",
+    aspect: "portrait",
+    ratio: 0.6667,
+    featured: true,
+    medium: { en: "Motion · Glitch Temple · 1/1 (#145)", zh: "動態 · Glitch Temple · 1/1（#145）" },
+    note: {
+      en: "An octagonal garden window that never finishes loading.",
+      zh: "一扇一直還在載入的八角窗。"
+    },
+    objktUrl: "https://objkt.com/tokens/KT1EcCZ6sD2fHp2sHDC6VMenc8ybeXNZWedU/145"
+  },
+  {
     id: "do-not-interrupt-deity",
     series: "glitch-temple",
     seriesLabel: { en: "Glitch Temple", zh: "故障神廟" },
@@ -159,76 +177,58 @@ window.TAIMEI_ARCHIVE.WORKS = [
     objktUrl: "https://objkt.com/tokens/KT1G4mz8Jv7PGqQiZM38g6AaRVziZ6ydM8FJ/28"
   },
   {
-    id: "wukong-power-grid",
-    series: "glitch-temple",
-    seriesLabel: { en: "Glitch Temple", zh: "故障神廟" },
-    title: { en: "Wukong Ate the Power Grid", zh: "悟空吃掉了電網" },
+    id: "bolt-from-the-blue",
+    series: "glitch-narrative",
+    seriesLabel: { en: "Glitch Narrative", zh: "渾沌敘事" },
+    title: { en: "A Bolt From the Blue", zh: "晴天霹靂" },
+    year: "2026",
+    type: "image",
+    src: "media/bolt-from-the-blue.webp",
+    aspect: "portrait",
+    ratio: 0.6669,
+    featured: true,
+    medium: { en: "Portrait photograph & Processing (#48)", zh: "人像攝影與 Processing（#48）" },
+    note: {
+      en: "Brick, skin, and teal pixel-sorting held right before the frame dissolves into rain.",
+      zh: "紅磚、身體與青綠像素排序停駐在畫面即將潰散成雨絲的那一秒。"
+    },
+    objktUrl: "https://objkt.com/tokens/KT1VTYatCWzec7r47EPaFRjdfg1cwB2RFnVx/48"
+  },
+  {
+    id: "solid-a-moment-ago",
+    series: "glitch-narrative",
+    seriesLabel: { en: "Glitch Narrative", zh: "渾沌敘事" },
+    title: { en: "I Was Solid a Moment Ago", zh: "I Was Solid a Moment Ago" },
     year: "2026",
     type: "video",
-    src: "media/loop-wukong-power-grid.mp4",
+    src: "media/loop-solid-a-moment-ago.mp4",
     aspect: "landscape",
     ratio: 1.5,
     featured: true,
-    medium: { en: "Looping motion · Madou Daitian Temple & Glitch Temple (#34)", zh: "循環動態 · 麻豆代天府天堂景與 Glitch Temple（#34）" },
+    medium: { en: "Generative art in Processing, from a digital photograph · 1800 × 1200, ed. 6 (#40)", zh: "數位攝影與 Processing 生成動態 · 1800 × 1200，版數 6（#40）" },
     note: {
-      en: "South Heavenly Gate photographed inside Madou Daitian Temple's Heaven hall and bent through Glitch Temple.",
-      zh: "拍攝於麻豆代天府天堂景的南天門，經由 Glitch Temple 轉譯為不斷跳動的電網動態。"
+      en: "A figure breaking into vertical teal pixel tides, 61 frames at 25fps.",
+      zh: "人物在 25fps、61 格動態中逐步消散成垂直青色像素浪潮。"
     },
-    objktUrl: "https://objkt.com/tokens/KT1G4mz8Jv7PGqQiZM38g6AaRVziZ6ydM8FJ/34"
+    objktUrl: "https://objkt.com/tokens/KT1VTYatCWzec7r47EPaFRjdfg1cwB2RFnVx/40"
   },
   {
-    id: "water-still-running",
-    series: "broken-pixel",
-    seriesLabel: { en: "Broken Pixel Reading Room", zh: "破碎像素閱讀室" },
-    title: { en: "Water Still Running", zh: "水還在流" },
-    year: "2026",
-    type: "video",
-    src: "media/loop-water-still-running.mp4",
-    aspect: "portrait",
-    ratio: 0.6667,
-    featured: true,
-    medium: { en: "Looping motion · Glitch Temple · 1/1 (#145)", zh: "循環動態 · Glitch Temple · 1/1（#145）" },
-    note: {
-      en: "An octagonal garden window that never finishes loading.",
-      zh: "一扇一直還在載入的八角窗。"
-    },
-    objktUrl: "https://objkt.com/tokens/KT1EcCZ6sD2fHp2sHDC6VMenc8ybeXNZWedU/145"
-  },
-  {
-    id: "impermanence",
-    series: "glitch-narrative",
-    seriesLabel: { en: "Glitch Narrative", zh: "渾沌敘事" },
-    title: { en: "Impermanence", zh: "無常" },
+    id: "afterlife-continued",
+    series: "glitch-temple",
+    seriesLabel: { en: "Glitch Temple", zh: "故障神廟" },
+    title: { en: "The Afterlife Continued", zh: "The Afterlife Continued" },
     year: "2026",
     type: "image",
-    src: "media/impermanence.webp",
-    aspect: "square",
-    ratio: 1.0,
+    src: "media/afterlife-continued.webp",
+    aspect: "landscape",
+    ratio: 1.5,
     featured: true,
-    medium: { en: "ID photograph & Processing · 1/1 (#37)", zh: "證件照與 Processing · 1/1（#37）" },
+    medium: { en: "Madou Daitian Temple hell scenes & Glitch Temple · 6000 × 4000 px, 1/1 (#27)", zh: "麻豆代天府十八地獄攝影與 Glitch Temple · 6000 × 4000 px，1/1（#27）" },
     note: {
-      en: "A contact-sheet archive of ID-portrait variants suspended over a fine gray pixel mesh.",
-      zh: "漂浮在細密灰色像素網格上的多組證件照變異檔案。"
+      en: "Bodies fragment, authority flickers, and the afterlife continues despite its technical difficulties.",
+      zh: "攝於麻豆代天府十八地獄景並經由 Glitch Temple 轉化：身體碎裂、權威閃爍，陰間仍在技術故障之中繼續運轉。"
     },
-    objktUrl: "https://objkt.com/tokens/KT1VTYatCWzec7r47EPaFRjdfg1cwB2RFnVx/37"
-  },
-  {
-    id: "face-data-deleting",
-    series: "glitch-narrative",
-    seriesLabel: { en: "Glitch Narrative", zh: "渾沌敘事" },
-    title: { en: "My face is just data that hasn't finished deleting yet", zh: "我的臉只是還沒刪完的資料" },
-    year: "2025",
-    type: "image",
-    src: "media/face-data-deleting.webp",
-    aspect: "portrait",
-    ratio: 0.6667,
-    featured: true,
-    medium: { en: "Digital photograph, Processing, Illustrator · 4000 × 6000 px · 1/1 (#31)", zh: "數位攝影、Processing、Illustrator · 4000 × 6000 px · 1/1（#31）" },
-    note: {
-      en: "A memento mori for the information age. The lifecycle of a quantified self, from scannable product to corrupted data.",
-      zh: "資訊時代的死亡提醒（Memento Mori）。一個被量化的自我，從可掃描的商品一步步退成損毀資料的生命週期。"
-    },
-    objktUrl: "https://objkt.com/tokens/KT1VTYatCWzec7r47EPaFRjdfg1cwB2RFnVx/31"
+    objktUrl: "https://objkt.com/tokens/KT1G4mz8Jv7PGqQiZM38g6AaRVziZ6ydM8FJ/27"
   },
   {
     id: "the-void-sanctuary",
@@ -249,113 +249,6 @@ window.TAIMEI_ARCHIVE.WORKS = [
     objktUrl: "https://objkt.com/tokens/KT1VTYatCWzec7r47EPaFRjdfg1cwB2RFnVx/21"
   },
   {
-    id: "void-sanctuary-1bit-study",
-    series: "glitch-narrative",
-    seriesLabel: { en: "Glitch Narrative", zh: "渾沌敘事" },
-    title: { en: "The Void Sanctuary — 1-Bit Portrait Study", zh: "空隙庇護所 — 單色肖像研究" },
-    year: "2025",
-    type: "image",
-    src: "media/void-sanctuary-portrait.webp",
-    aspect: "square",
-    ratio: 1.0,
-    featured: false,
-    medium: { en: "ID photograph & 1-bit dithering in Processing · Process study", zh: "證件照與 Processing 單色抖動 · 研究稿" },
-    note: {
-      en: "The standardized state ID photo decompressed into an open 1-bit pixel field.",
-      zh: "將標準證件照解壓縮為開放的單色像素場域。"
-    },
-    objktUrl: "https://objkt.com/collections/KT1VTYatCWzec7r47EPaFRjdfg1cwB2RFnVx"
-  },
-  {
-    id: "not-screaming-just-rendering",
-    series: "glitch-narrative",
-    seriesLabel: { en: "Glitch Narrative", zh: "渾沌敘事" },
-    title: { en: "Not screaming, just rendering", zh: "沒有尖叫，只是在渲染" },
-    year: "2025",
-    type: "video",
-    src: "media/loop-not-screaming.mp4",
-    aspect: "portrait",
-    ratio: 0.786,
-    featured: true,
-    medium: { en: "Looping motion · ID photo & Processing · 787 × 1000 px, 25 fps (#32)", zh: "循環動態 · 證件照與 Processing · 787 × 1000 px，25 fps（#32）" },
-    note: {
-      en: "The Void Sanctuary portrait pushed into continuous RGB scanline drift.",
-      zh: "《空隙庇護所》肖像進入持續偏移的 RGB 掃描線動態循環。"
-    },
-    objktUrl: "https://objkt.com/tokens/KT1VTYatCWzec7r47EPaFRjdfg1cwB2RFnVx/32"
-  },
-  {
-    id: "void-sanctuary-red-matrix",
-    series: "glitch-narrative",
-    seriesLabel: { en: "Glitch Narrative", zh: "渾沌敘事" },
-    title: { en: "Void Sanctuary — Red Overprint", zh: "空隙庇護所 — 朱紅疊印" },
-    year: "2025",
-    type: "image",
-    src: "media/void-sanctuary-red-matrix.webp",
-    aspect: "portrait",
-    ratio: 0.6665,
-    featured: false,
-    medium: { en: "ID photograph, Processing, Illustrator · Void Sanctuary study", zh: "證件照、Processing、Illustrator ·《空隙庇護所》研究稿" },
-    note: {
-      en: "Double-overlaid cobalt and vermilion matrix from The Void Sanctuary archive, colliding portrait frames, barcodes, and pixel skulls.",
-      zh: "《空隙庇護所》檔案中的鈷藍與朱紅雙層疊印矩陣，讓肖像、條碼與像素骷髏正面交錯。"
-    },
-    objktUrl: "https://objkt.com/collections/KT1VTYatCWzec7r47EPaFRjdfg1cwB2RFnVx"
-  },
-  {
-    id: "void-sanctuary-id-source",
-    series: "glitch-narrative",
-    seriesLabel: { en: "Glitch Narrative", zh: "渾沌敘事" },
-    title: { en: "Standardized ID Photo (Source)", zh: "標準證件照（原始母片）" },
-    year: "2025",
-    type: "image",
-    src: "media/void-sanctuary-id-source.webp",
-    aspect: "portrait",
-    ratio: 0.787,
-    featured: false,
-    medium: { en: "Standardized Taiwanese ID photograph · Source image for The Void Sanctuary & Paradox", zh: "標準台灣證件照 ·《空隙庇護所》與《Paradox》原始母片" },
-    note: {
-      en: "The un-glitched starting frame—the compressed state format that Paradox and The Void Sanctuary decompress.",
-      zh: "尚未故障化的起點畫面——《Paradox》與《空隙庇護所》試圖解壓縮的標準證件格式。"
-    }
-  },
-  {
-    id: "crooked-character",
-    series: "typo",
-    seriesLabel: { en: "Typo", zh: "Typo 寫字而已" },
-    title: { en: "She declares: this crooked character is allowed to exist.", zh: "她宣布：這個歪掉的字獲准存在。" },
-    year: "2026",
-    type: "image",
-    src: "media/typo-crooked-character.webp",
-    aspect: "landscape",
-    ratio: 1.5,
-    featured: true,
-    medium: { en: "3D-printer brush & ink (Almost Human, Buddy), glitched in Glitch Temple (Tai Mei) · 6000 × 4000 px", zh: "3D 列印機毛筆墨水書寫（Almost Human、Buddy），台妹於 Glitch Temple 故障創作 · 6000 × 4000 px" },
-    note: {
-      en: "Written on paper with a real brush held by a 3D printer, then scanned and pushed through Glitch Temple's dither quilt and tectonic lens.",
-      zh: "由 3D 列印機握持真實毛筆與墨水寫於宣紙，掃描後進入 Glitch Temple 交錯出格紋與斷裂邊界。"
-    },
-    objktUrl: "https://objkt.com/collections/KT1M5qoW3RVRWGe1HyCd3EDdJGqJjDnv7wJz"
-  },
-  {
-    id: "two-factor-auth",
-    series: "glitch-temple",
-    seriesLabel: { en: "Glitch Temple", zh: "故障神廟" },
-    title: { en: "Two-Factor Authentication", zh: "雙重驗證" },
-    year: "2026",
-    type: "video",
-    src: "media/loop-two-factor-auth.mp4",
-    aspect: "landscape",
-    ratio: 1.3333,
-    featured: true,
-    medium: { en: "Looping motion · Taiwanese Door Gods & Glitch Temple", zh: "循環動態 · 台灣門神與 Glitch Temple" },
-    note: {
-      en: "Taiwanese Door Gods (門神), still screening visitors at the temple gate in RGB static.",
-      zh: "台灣門神，還在廟口用 RGB 雜訊做雙重驗證。"
-    },
-    objktUrl: "https://objkt.com/collections/KT1G4mz8Jv7PGqQiZM38g6AaRVziZ6ydM8FJ"
-  },
-  {
     id: "pong-keep-moving",
     series: "broken-pixel",
     seriesLabel: { en: "Broken Pixel Reading Room", zh: "破碎像素閱讀室" },
@@ -366,7 +259,7 @@ window.TAIMEI_ARCHIVE.WORKS = [
     aspect: "landscape",
     ratio: 1.25,
     featured: true,
-    medium: { en: "Looping motion · Glitch Temple · 1/1 (#149)", zh: "循環動態 · Glitch Temple · 1/1（#149）" },
+    medium: { en: "Motion · Glitch Temple · 1/1 (#149)", zh: "動態 · Glitch Temple · 1/1（#149）" },
     note: {
       en: "Called pong on the run.",
       zh: "紅中碰了繼續走，沒空上桌。"
@@ -374,40 +267,40 @@ window.TAIMEI_ARCHIVE.WORKS = [
     objktUrl: "https://objkt.com/tokens/KT1EcCZ6sD2fHp2sHDC6VMenc8ybeXNZWedU/149"
   },
   {
-    id: "18th-level-144p",
+    id: "keep-monkey-out",
     series: "glitch-temple",
     seriesLabel: { en: "Glitch Temple", zh: "故障神廟" },
-    title: { en: "18th Level, Buffering at 144p", zh: "十八地獄，144p 緩衝中" },
-    year: "2026",
-    type: "image",
-    src: "media/18th-level-144p.webp",
-    aspect: "landscape",
-    ratio: 1.4995,
-    featured: true,
-    medium: { en: "Temple photograph & Glitch Temple (#23)", zh: "廟宇攝影與 Glitch Temple（#23）" },
-    note: {
-      en: "Entrance to the Eighteen Levels of Hell at Madou Daitian Temple, compressed and rattled until the concrete gate turns into low-bitrate static.",
-      zh: "麻豆代天府十八地獄入口，經由低位元率般的雜訊與像素抖動重新渲染。"
-    },
-    objktUrl: "https://objkt.com/tokens/KT1G4mz8Jv7PGqQiZM38g6AaRVziZ6ydM8FJ/23"
-  },
-  {
-    id: "twelve-vessels",
-    series: "broken-pixel",
-    seriesLabel: { en: "Broken Pixel Reading Room", zh: "破碎像素閱讀室" },
-    title: { en: "Twelve Vessels for One Mountain", zh: "一座山的十二個容器" },
+    title: { en: "Keep monkey out of heaven", zh: "Keep monkey out of heaven" },
     year: "2026",
     type: "video",
-    src: "media/loop-twelve-vessels.mp4",
-    aspect: "portrait",
-    ratio: 0.6667,
+    src: "media/loop-keep-monkey-out.mp4",
+    aspect: "landscape",
+    ratio: 1.5,
     featured: true,
-    medium: { en: "Looping motion · Glitch Temple (#146)", zh: "循環動態 · Glitch Temple（#146）" },
+    medium: { en: "Madou Daitian Temple heaven scenes & Glitch Temple · 1800 × 1200, ed. 7 (#33)", zh: "麻豆代天府天堂景與 Glitch Temple · 1800 × 1200，版數 7（#33）" },
     note: {
-      en: "Same mountain, twelve unstable buffers.",
-      zh: "同一座山，十二個不穩定的訊號容器。"
+      en: "South Heavenly Gate (Nantianmen) photographed in Madou Daitian Temple's heaven scenes and transformed through Glitch Temple.",
+      zh: "攝於麻豆代天府天堂景的南天門，經由 Glitch Temple 轉化：孫悟空大鬧天宮的界線，後來成了取經路上來去自如的旋轉門。"
     },
-    objktUrl: "https://objkt.com/tokens/KT1EcCZ6sD2fHp2sHDC6VMenc8ybeXNZWedU/146"
+    objktUrl: "https://objkt.com/tokens/KT1G4mz8Jv7PGqQiZM38g6AaRVziZ6ydM8FJ/33"
+  },
+  {
+    id: "serenity",
+    series: "glitch-temple",
+    seriesLabel: { en: "Glitch Temple", zh: "故障神廟" },
+    title: { en: "Serenity", zh: "Serenity" },
+    year: "2024",
+    type: "image",
+    src: "media/serenity.webp",
+    aspect: "landscape",
+    ratio: 1.5,
+    featured: true,
+    medium: { en: "Temple photograph & Processing · 6000 × 4000 px, 1/1 (#1)", zh: "台灣廟宇攝影與 Processing · 6000 × 4000 px，1/1（#1）" },
+    note: {
+      en: "The first work in Glitch Temple (2024): traditional Taiwanese temple beam architecture stretched into horizontal strata of turquoise, gold, and vermilion.",
+      zh: "《故障神廟》系列第一件作品（2024）：傳統台灣廟宇樑柱與彩繪在演算法裡延展成青綠、金黃與朱紅的橫向層理。"
+    },
+    objktUrl: "https://objkt.com/tokens/KT1G4mz8Jv7PGqQiZM38g6AaRVziZ6ydM8FJ/1"
   },
   {
     id: "end-less",
@@ -429,22 +322,183 @@ window.TAIMEI_ARCHIVE.WORKS = [
     objktUrl: "https://objkt.com/collections/KT1M5qoW3RVRWGe1HyCd3EDdJGqJjDnv7wJz"
   },
   {
-    id: "bolt-from-the-blue",
+    id: "not-screaming-just-rendering",
     series: "glitch-narrative",
     seriesLabel: { en: "Glitch Narrative", zh: "渾沌敘事" },
-    title: { en: "A Bolt From the Blue", zh: "晴天霹靂" },
+    title: { en: "Not screaming, just rendering", zh: "沒有尖叫，只是在渲染" },
+    year: "2025",
+    type: "video",
+    src: "media/loop-not-screaming.mp4",
+    aspect: "portrait",
+    ratio: 0.786,
+    featured: true,
+    medium: { en: "Motion · ID photo & Processing · 787 × 1000 px, 25 fps (#32)", zh: "動態 · 證件照與 Processing · 787 × 1000 px，25 fps（#32）" },
+    note: {
+      en: "The Void Sanctuary portrait pushed into continuous RGB scanline drift.",
+      zh: "《空隙庇護所》肖像進入持續偏移的 RGB 掃描線動態循環。"
+    },
+    objktUrl: "https://objkt.com/tokens/KT1VTYatCWzec7r47EPaFRjdfg1cwB2RFnVx/32"
+  },
+  {
+    id: "two-factor-auth",
+    series: "glitch-temple",
+    seriesLabel: { en: "Glitch Temple", zh: "故障神廟" },
+    title: { en: "Two-Factor Authentication", zh: "雙重驗證" },
+    year: "2026",
+    type: "video",
+    src: "media/loop-two-factor-auth.mp4",
+    aspect: "landscape",
+    ratio: 1.3333,
+    featured: true,
+    medium: { en: "Motion · Taiwanese Door Gods & Glitch Temple", zh: "動態 · 台灣門神與 Glitch Temple" },
+    note: {
+      en: "Taiwanese Door Gods (門神), still screening visitors at the temple gate in RGB static.",
+      zh: "台灣門神，還在廟口用 RGB 雜訊做雙重驗證。"
+    },
+    objktUrl: "https://objkt.com/collections/KT1G4mz8Jv7PGqQiZM38g6AaRVziZ6ydM8FJ"
+  },
+  {
+    id: "wukong-power-grid",
+    series: "glitch-temple",
+    seriesLabel: { en: "Glitch Temple", zh: "故障神廟" },
+    title: { en: "Wukong Ate the Power Grid", zh: "悟空吃掉了電網" },
+    year: "2026",
+    type: "video",
+    src: "media/loop-wukong-power-grid.mp4",
+    aspect: "landscape",
+    ratio: 1.5,
+    featured: true,
+    medium: { en: "Motion · Madou Daitian Temple & Glitch Temple (#34)", zh: "動態 · 麻豆代天府天堂景與 Glitch Temple（#34）" },
+    note: {
+      en: "South Heavenly Gate photographed inside Madou Daitian Temple's Heaven hall and bent through Glitch Temple.",
+      zh: "拍攝於麻豆代天府天堂景的南天門，經由 Glitch Temple 轉譯為不斷跳動的電網動態。"
+    },
+    objktUrl: "https://objkt.com/tokens/KT1G4mz8Jv7PGqQiZM38g6AaRVziZ6ydM8FJ/34"
+  },
+  {
+    id: "18th-level-144p",
+    series: "glitch-temple",
+    seriesLabel: { en: "Glitch Temple", zh: "故障神廟" },
+    title: { en: "18th Level, Buffering at 144p", zh: "十八地獄，144p 緩衝中" },
     year: "2026",
     type: "image",
-    src: "media/bolt-from-the-blue.webp",
-    aspect: "portrait",
-    ratio: 0.6669,
+    src: "media/18th-level-144p.webp",
+    aspect: "landscape",
+    ratio: 1.4995,
     featured: true,
-    medium: { en: "Portrait photograph & Processing (#48)", zh: "人像攝影與 Processing（#48）" },
+    medium: { en: "Temple photograph & Glitch Temple (#23)", zh: "廟宇攝影與 Glitch Temple（#23）" },
     note: {
-      en: "Brick, skin, and teal pixel-sorting held right before the frame dissolves into rain.",
-      zh: "紅磚、身體與青綠像素排序停駐在畫面即將潰散成雨絲的那一秒。"
+      en: "Entrance to the Eighteen Levels of Hell at Madou Daitian Temple, compressed and rattled until the concrete gate turns into low-bitrate static.",
+      zh: "麻豆代天府十八地獄入口，經由低位元率般的雜訊與像素抖動重新渲染。"
     },
-    objktUrl: "https://objkt.com/tokens/KT1VTYatCWzec7r47EPaFRjdfg1cwB2RFnVx/48"
+    objktUrl: "https://objkt.com/tokens/KT1G4mz8Jv7PGqQiZM38g6AaRVziZ6ydM8FJ/23"
+  },
+  {
+    id: "photo-urban-whirl",
+    series: "photo-origin",
+    seriesLabel: { en: "La Tai Mei, La Resistance", zh: "La Tai Mei, La Resistance" },
+    title: { en: "Urban Whirl", zh: "Urban Whirl" },
+    year: "2024",
+    type: "image",
+    src: "media/photo-urban-whirl.webp",
+    aspect: "landscape",
+    ratio: 1.4995,
+    featured: true,
+    medium: { en: "Digital photography · Exhibited at Huashan 1914 (Fragments · Essence · Emerge)", zh: "數位攝影 · 華山 1914《碎念成形》展出" },
+    note: {
+      en: "Exhibited in Fragments · Essence · Emerge on the Huashan 1914 Elevator LED Wall (Dec 2024 – Jan 2025).",
+      zh: "展出於華山 1914 電梯 LED 牆《碎念成形》（2024 年 12 月 – 2025 年 1 月）。"
+    },
+    objktUrl: "https://objkt.com/collections/KT1PdzcGyAP4J2K2rb1GWqD2ogcTADqmMwdp"
+  },
+  {
+    id: "impermanence",
+    series: "glitch-narrative",
+    seriesLabel: { en: "The Void Sanctuary", zh: "空隙庇護所" },
+    title: { en: "Impermanence", zh: "無常" },
+    year: "2025",
+    type: "image",
+    src: "media/impermanence.webp",
+    aspect: "square",
+    ratio: 1.0,
+    featured: false,
+    medium: { en: "ID photo, Processing, Illustrator, Photoshop · 4000 × 4000 px · 1/1 (#37)", zh: "證件照、Processing、Illustrator、Photoshop · 4000 × 4000 px · 1/1（#37）" },
+    note: {
+      en: "A different temperature of disappearing. Everything is already becoming pixel-ash. Process study for The Void Sanctuary.",
+      zh: "另一種溫度的消失。一切都已經正在化為像素灰燼。《空隙庇護所》系列延伸研究。"
+    },
+    objktUrl: "https://objkt.com/tokens/KT1VTYatCWzec7r47EPaFRjdfg1cwB2RFnVx/37"
+  },
+  {
+    id: "face-data-deleting",
+    series: "glitch-narrative",
+    seriesLabel: { en: "The Void Sanctuary", zh: "空隙庇護所" },
+    title: { en: "My face is just data that hasn't finished deleting yet", zh: "我的臉只是還沒刪完的資料" },
+    year: "2025",
+    type: "image",
+    src: "media/face-data-deleting.webp",
+    aspect: "portrait",
+    ratio: 0.6667,
+    featured: false,
+    medium: { en: "Digital photograph, Processing, Illustrator · 4000 × 6000 px · 1/1 (#31)", zh: "數位攝影、Processing、Illustrator · 4000 × 6000 px · 1/1（#31）" },
+    note: {
+      en: "A memento mori for the information age. Part of The Void Sanctuary archive.",
+      zh: "資訊時代的死亡提醒（Memento Mori），收錄於《空隙庇護所》系列。"
+    },
+    objktUrl: "https://objkt.com/tokens/KT1VTYatCWzec7r47EPaFRjdfg1cwB2RFnVx/31"
+  },
+  {
+    id: "void-sanctuary-1bit-study",
+    series: "glitch-narrative",
+    seriesLabel: { en: "The Void Sanctuary", zh: "空隙庇護所" },
+    title: { en: "The Void Sanctuary — 1-Bit Portrait Study", zh: "空隙庇護所 — 單色肖像研究" },
+    year: "2025",
+    type: "image",
+    src: "media/void-sanctuary-portrait.webp",
+    aspect: "square",
+    ratio: 1.0,
+    featured: false,
+    medium: { en: "ID photograph & 1-bit dithering in Processing · Process study", zh: "證件照與 Processing 單色抖動 · 研究稿" },
+    note: {
+      en: "The standardized state ID photo decompressed into an open 1-bit pixel field.",
+      zh: "將標準證件照解壓縮為開放的單色像素場域。"
+    },
+    objktUrl: "https://objkt.com/collections/KT1VTYatCWzec7r47EPaFRjdfg1cwB2RFnVx"
+  },
+  {
+    id: "void-sanctuary-red-matrix",
+    series: "glitch-narrative",
+    seriesLabel: { en: "The Void Sanctuary", zh: "空隙庇護所" },
+    title: { en: "Void Sanctuary — Red Overprint", zh: "空隙庇護所 — 朱紅疊印" },
+    year: "2025",
+    type: "image",
+    src: "media/void-sanctuary-red-matrix.webp",
+    aspect: "portrait",
+    ratio: 0.6665,
+    featured: false,
+    medium: { en: "ID photograph, Processing, Illustrator · Void Sanctuary study", zh: "證件照、Processing、Illustrator ·《空隙庇護所》研究稿" },
+    note: {
+      en: "Double-overlaid cobalt and vermilion matrix from The Void Sanctuary archive, colliding portrait frames, barcodes, and pixel skulls.",
+      zh: "《空隙庇護所》檔案中的鈷藍與朱紅雙層疊印矩陣，讓肖像、條碼與像素骷髏正面交錯。"
+    },
+    objktUrl: "https://objkt.com/collections/KT1VTYatCWzec7r47EPaFRjdfg1cwB2RFnVx"
+  },
+  {
+    id: "void-sanctuary-id-source",
+    series: "glitch-narrative",
+    seriesLabel: { en: "The Void Sanctuary", zh: "空隙庇護所" },
+    title: { en: "Standardized ID Photo (Source)", zh: "標準證件照（原始母片）" },
+    year: "2025",
+    type: "image",
+    src: "media/void-sanctuary-id-source.webp",
+    aspect: "portrait",
+    ratio: 0.787,
+    featured: false,
+    medium: { en: "Standardized Taiwanese ID photograph · Source image for The Void Sanctuary & Paradox", zh: "標準台灣證件照 ·《空隙庇護所》與《Paradox》原始母片" },
+    note: {
+      en: "The un-glitched starting frame—the compressed state format that Paradox and The Void Sanctuary decompress.",
+      zh: "尚未故障化的起點畫面——《Paradox》與《空隙庇護所》試圖解壓縮的標準證件格式。"
+    }
   },
   {
     id: "nantianmen-left-chat",
@@ -485,8 +539,8 @@ window.TAIMEI_ARCHIVE.WORKS = [
   {
     id: "void-sanctuary-matrix",
     series: "glitch-narrative",
-    seriesLabel: { en: "Glitch Narrative", zh: "渾沌敘事" },
-    title: { en: "Void Sanctuary Study", zh: "虛空聖殿研究" },
+    seriesLabel: { en: "The Void Sanctuary", zh: "空隙庇護所" },
+    title: { en: "Void Sanctuary Study", zh: "空隙庇護所研究" },
     year: "2025",
     type: "image",
     src: "media/void-sanctuary-matrix.webp",
@@ -499,24 +553,6 @@ window.TAIMEI_ARCHIVE.WORKS = [
       zh: "藍調肖像、紅格序列與骷髏切片散落於同一張像素格網。"
     },
     objktUrl: "https://objkt.com/collections/KT1VTYatCWzec7r47EPaFRjdfg1cwB2RFnVx"
-  },
-  {
-    id: "broken-pixel-spectrum",
-    series: "broken-pixel",
-    seriesLabel: { en: "Broken Pixel Reading Room", zh: "破碎像素閱讀室" },
-    title: { en: "Signal Columns", zh: "訊號柱列" },
-    year: "2025",
-    type: "image",
-    src: "media/broken-pixel-spectrum.webp",
-    aspect: "square",
-    ratio: 1.0,
-    featured: true,
-    medium: { en: "Generative glitch in Processing", zh: "Processing 生成故障藝術" },
-    note: {
-      en: "Iridescent vertical signal bands stacked in Processing.",
-      zh: "於 Processing 堆疊出的虹彩垂直訊號頻段。"
-    },
-    objktUrl: "https://objkt.com/collections/KT1EcCZ6sD2fHp2sHDC6VMenc8ybeXNZWedU"
   },
   {
     id: "broken-pixel-scanline",
@@ -535,24 +571,6 @@ window.TAIMEI_ARCHIVE.WORKS = [
       zh: "銳利黑白掃描線之中切出一道錯位的 RGB 內框。"
     },
     objktUrl: "https://objkt.com/collections/KT1EcCZ6sD2fHp2sHDC6VMenc8ybeXNZWedU"
-  },
-  {
-    id: "photo-urban-whirl",
-    series: "photo-origin",
-    seriesLabel: { en: "La Tai Mei, La Resistance", zh: "La Tai Mei, La Resistance" },
-    title: { en: "Urban Whirl", zh: "Urban Whirl" },
-    year: "2024",
-    type: "image",
-    src: "media/photo-urban-whirl.webp",
-    aspect: "landscape",
-    ratio: 1.4995,
-    featured: true,
-    medium: { en: "Digital photography · Exhibited at Huashan 1914 (Fragments · Essence · Emerge)", zh: "數位攝影 · 華山 1914《碎念成形》展出" },
-    note: {
-      en: "Exhibited in Fragments · Essence · Emerge on the Huashan 1914 Elevator LED Wall (Dec 2024 – Jan 2025).",
-      zh: "展出於華山 1914 電梯 LED 牆《碎念成形》（2024 年 12 月 – 2025 年 1 月）。"
-    },
-    objktUrl: "https://objkt.com/collections/KT1PdzcGyAP4J2K2rb1GWqD2ogcTADqmMwdp"
   },
   {
     id: "photo-refuse-to-behave",

@@ -371,8 +371,8 @@
 
     const OFFSHOOTS = [
       { id: "31", title: { en: "My face is just data that hasn't finished deleting yet", zh: "我的臉只是還沒刪完的資料" }, edition: "1/1", year: "2025", src: "media/face-data-deleting.webp", type: "image", url: "https://objkt.com/tokens/KT1VTYatCWzec7r47EPaFRjdfg1cwB2RFnVx/31" },
-      { id: "32", title: { en: "Not screaming, just rendering", zh: "沒有尖叫，只是在渲染" }, edition: "Loop · ed. 5", year: "2025", src: "media/loop-not-screaming.mp4", type: "video", url: "https://objkt.com/tokens/KT1VTYatCWzec7r47EPaFRjdfg1cwB2RFnVx/32" },
-      { id: "37", title: { en: "Impermanence", zh: "無常" }, edition: "1/1", year: "2026", src: "media/impermanence.webp", type: "image", url: "https://objkt.com/tokens/KT1VTYatCWzec7r47EPaFRjdfg1cwB2RFnVx/37" },
+      { id: "32", title: { en: "Not screaming, just rendering", zh: "沒有尖叫，只是在渲染" }, edition: "ed. 5", year: "2025", src: "media/loop-not-screaming.mp4", type: "video", url: "https://objkt.com/tokens/KT1VTYatCWzec7r47EPaFRjdfg1cwB2RFnVx/32" },
+      { id: "37", title: { en: "Impermanence", zh: "無常" }, edition: "1/1", year: "2025", src: "media/impermanence.webp", type: "image", url: "https://objkt.com/tokens/KT1VTYatCWzec7r47EPaFRjdfg1cwB2RFnVx/37" },
       { id: "ST", title: { en: "Void Sanctuary — Red Overprint", zh: "空隙庇護所 — 朱紅疊印" }, edition: "Study", year: "2025", src: "media/void-sanctuary-red-matrix.webp", type: "image", url: "https://objkt.com/collections/KT1VTYatCWzec7r47EPaFRjdfg1cwB2RFnVx" }
     ];
 
@@ -436,7 +436,7 @@
       $("#vs-grid-4").innerHTML = OFFSHOOTS.map((w, i) => {
         const idx = CORE_WORKS.length + ORIGIN_ITEMS.length + i;
         const media = w.type === "video"
-          ? `<video src="${w.src}" autoplay loop muted playsinline preload="metadata"></video><span class="media-badge">LOOP</span>`
+          ? `<video src="${w.src}" autoplay loop muted playsinline preload="metadata"></video>`
           : `<img src="${w.src}" alt="${w.title[state.lang]}" loading="lazy" />`;
         return `
           <figure class="vs-item">

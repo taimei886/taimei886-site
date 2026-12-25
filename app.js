@@ -147,8 +147,7 @@ function renderWorks() {
 
           if (w.type === "video") {
             mediaHtml = `
-              <video src="${w.src}" autoplay muted loop playsinline preload="metadata" aria-label="${title}"></video>
-              <span class="loop-badge">LOOP</span>`;
+              <video src="${w.src}" autoplay muted loop playsinline preload="metadata" aria-label="${title}"></video>`;
           } else if (w.type === "diptych") {
             mediaHtml = `
               <div class="diptych-pair">
@@ -234,7 +233,7 @@ function renderExhibitions() {
           const btnStyle = row.height ? `style="height:${row.height}px"` : "";
           const mediaHtml =
             d.type === "video"
-              ? `<video src="${d.src}" autoplay muted loop playsinline preload="metadata" aria-label="${d.title[state.lang]}"></video><span class="loop-badge">CLIP</span>`
+              ? `<video src="${d.src}" autoplay muted loop playsinline preload="metadata" aria-label="${d.title[state.lang]}"></video>`
               : `<img src="${d.src}" alt="${d.title[state.lang]}" loading="lazy" />`;
           return `
             <figure class="doc-card" ${cardStyle}>
