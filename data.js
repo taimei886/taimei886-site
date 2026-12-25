@@ -829,7 +829,7 @@ window.TAIMEI_ARCHIVE.PRACTICE_SECTIONS = {
       heading: "Un-breaking Identity",
       body: [
         "My work starts with the camera and moves into open-source code and generative tools. The standardized ID photo is the first interruption: a state format designed to compress a living person into a flat, unambiguous file. Glitch is how I decompress that frame.",
-        "I chose the name Tai Mei in 2021 by taking a slur used to shrink Taiwanese women and running it as my own program. Born in 1987, the year martial law ended in Taiwan, I work out of a reality that international systems routinely treat as an error. When a viewer says they do not see the politics, that seamlessness belongs to the system they live inside."
+        "I chose the name Tai Mei in 2021 by taking a slur used to shrink Taiwanese women and running it as my own program. Born into the first generation after martial law ended in Taiwan, I work out of a reality that international systems routinely treat as an error. When a viewer says they do not see the politics, that seamlessness belongs to the system they live inside."
       ]
     },
     {
@@ -845,7 +845,7 @@ window.TAIMEI_ARCHIVE.PRACTICE_SECTIONS = {
       heading: "解壓縮身份",
       body: [
         "我的創作從攝影開始，延伸到開源程式與生成工具。標準化的證件照本身就是第一場暴力壓縮——要求一個活生生的人被扁平化為毫無模糊空間的檔案。我用故障去解壓縮它，讓像素成為另一種還原。",
-        "2021 年我選擇以「台妹」作為數位藝術家代號，把原本用來貶低台灣女性的標籤拆解成自己能執行的程式。生於台灣解嚴的 1987 年，我們每日活在世界地緣政治代碼的裂縫裡。作品之所以具有政治性，源於這個無法迴避的日常脈絡本身。"
+        "2021 年我選擇以「台妹」作為數位藝術家代號，把原本用來貶低台灣女性的標籤拆解成自己能執行的程式。身為台灣解嚴後成長的第一代，我們每日活在世界地緣政治代碼的裂縫裡。作品之所以具有政治性，源於這個無法迴避的日常脈絡本身。"
       ]
     },
     {
