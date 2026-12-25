@@ -55,7 +55,7 @@ window.TAIMEI_ARCHIVE.UI_COPY = {
       "glitch-narrative": "Portraits and standardized ID photographs decompressed in Processing—sparked by Memento Mori_Gain&Loss (Absurdharma #3) and developed into The Void Sanctuary series.",
       "glitch-temple": "Taiwanese temple photography routed through code and Glitch Temple—treating temple noise, door gods, and hell halls as a permissionless street gallery.",
       "broken-pixel": "An intimate space with digital disruption: generative code loops, dithered structures, and deadpan experiments.",
-      "typo": "Three hands keeping their accidents: calligraphy written with real brush and ink by a 3D printer (Almost Human & Buddy), scanned and glitched in Glitch Temple by Tai Mei.",
+      "typo": "Four hands keeping their accidents: calligraphy written with real brush and ink by a 3D printer (Almost Human & Buddy), scanned and glitched in Glitch Temple (built with Sazed) by Tai Mei.",
       "photo-origin": "Origin archive (2022–2024). Before the pixels broke, the camera was already reclaiming 'Tai Mei' on Taiwanese streets."
     },
     exhibitionsHeading: "Exhibitions & Talks",
@@ -102,7 +102,7 @@ window.TAIMEI_ARCHIVE.UI_COPY = {
       "glitch-narrative": "從標準證件照與人物肖像出發，透過 Processing 解壓縮影像；起源於《Memento Mori_Gain&Loss》（Absurdharma #3），延伸發展出《空隙庇護所》系列。",
       "glitch-temple": "將台灣廟宇、門神與麻豆代天府十八地獄場景輸入程式與故障神廟工具，延續台灣廟口無需許可的街頭美術館精神。",
       "broken-pixel": "與數位干擾共處的私密閱讀空間：生成式程式碼、像素抖動與帶點荒謬冷幽默的動態實驗。",
-      "typo": "三雙手各自保留意外：3D 列印機握著真毛筆與墨水寫字（Almost Human 與 Buddy），掃描後由台妹送進 Glitch Temple 故障轉化。",
+      "typo": "四雙手各自保留意外：3D 列印機握著真毛筆與墨水寫字（Almost Human 與 Buddy），掃描後由台妹送進與 Sazed 共同打造的 Glitch Temple 故障轉化。",
       "photo-origin": "攝影原點檔案（2022–2024）。在像素開始崩裂之前，鏡頭早已在台灣街頭重新奪回「台妹」的名字。"
     },
     exhibitionsHeading: "展覽與演講",
@@ -406,7 +406,7 @@ window.TAIMEI_ARCHIVE.WORKS = [
     aspect: "diptych",
     ratio: 1.36,
     featured: true,
-    medium: { en: "Diptych · 3D-printer brush & ink (Almost Human, Buddy), glitched in Glitch Temple (Tai Mei) · 4000 × 6000 px each", zh: "雙聯作 · 3D 列印機毛筆墨水（Almost Human、Buddy），台妹於 Glitch Temple 故障轉化 · 各 4000 × 6000 px" },
+    medium: { en: "Diptych · 3D-printer brush & ink (Almost Human, Buddy), glitched in Glitch Temple (Tai Mei & Sazed) · 4000 × 6000 px each", zh: "雙聯作 · 3D 列印機毛筆墨水（Almost Human、Buddy），台妹與 Sazed 打造之 Glitch Temple 故障轉化 · 各 4000 × 6000 px" },
     note: {
       en: "Half of Endless. Read left to right in English: End, Less. Read right to left like traditional Chinese columns: 無盡 (Less, End). The directional reversal is itself a typo.",
       zh: "「無盡」的兩半。英文由左至右讀作 End Less；傳統中文由右至左讀作「無盡」。方向互換本身，就是一場錯字。"
@@ -836,7 +836,7 @@ window.TAIMEI_ARCHIVE.PRACTICE_SECTIONS = {
       heading: "Glitch as a Spirit",
       body: [
         "I think of glitch as a Spirit—an ethos of permissionless freedom rooted in Taiwanese temple streets: loud, layered, crowded with color, incense, and contradiction.",
-        "I taught myself Processing and GenerateMe scripts through dialogue with AI, then built Glitch Temple as my own studio instrument. Now my practice moves between photography, code, AI tools, and ink on paper—including Typo, where a 3D printer writes with a real brush (Almost Human and Buddy) before I pull those scanned sheets through Glitch Temple. At every step, a brush splits or a pixel slips, and we decide which accidents to keep."
+        "I taught myself Processing and GenerateMe scripts through dialogue with AI, then built Glitch Temple with Sazed as my own studio instrument. Now my practice moves between photography, code, AI tools, and ink on paper—including Typo, where a 3D printer writes with a real brush (Almost Human and Buddy) before I pull those scanned sheets through Glitch Temple. At every step, a brush splits or a pixel slips, and we decide which accidents to keep."
       ]
     }
   ],
@@ -852,7 +852,7 @@ window.TAIMEI_ARCHIVE.PRACTICE_SECTIONS = {
       heading: "作為一種精神的 Glitch",
       body: [
         "對我而言，Glitch 是一種精神（Spirit），一種無需許可的創作自由，很像台灣廟宇——喧鬧、繁複、色彩滿溢，本來就是最生猛的街頭美術館。",
-        "我以對話方式向 AI 學習 Processing 與 GenerateMe 開源腳本，並一步步打造出自己的創作樂器 Glitch Temple。在近期與 Almost Human 及 Buddy 合作的《Typo》系列裡，3D 列印機握著真實毛筆與墨水在紙上寫字，再由我掃描送進 Glitch Temple 進行故障轉化。筆鋒分岔、墨水暈開、像素錯位——我們一起決定哪些意外值得留下。"
+        "我以對話方式向 AI 學習 Processing 與 GenerateMe 開源腳本，並與 Sazed 一步步打造出自己的創作樂器 Glitch Temple。在與 Almost Human、Buddy、Sazed 合作的《Typo》系列裡，3D 列印機握著真實毛筆與墨水在紙上寫字，再由我掃描送進 Glitch Temple 進行故障轉化。筆鋒分岔、墨水暈開、像素錯位——我們一起決定哪些意外值得留下。"
       ]
     }
   ]
