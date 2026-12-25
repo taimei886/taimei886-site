@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en" data-theme="gallery" data-font="serif">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TAI MEI — La Tai Mei, La Resistance</title>
+  <meta name="description" content="Tai Mei (台妹) — Taiwanese artist working across photography, open-source code, Glitch Temple, and generative tools. Exhibitions, selected works, and readable archive." />
+  <link rel="canonical" href="https://taimei886.tw/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://taimei886.tw/" />
+  <meta property="og:title" content="TAI MEI — La Tai Mei, La Resistance" />
+  <meta property="og:description" content="Taiwanese artist working across photography, open-source code, and generative tools. Interrupting compressed images to un-break identity." />
+  <meta property="og:image" content="https://taimei886.tw/media/paradox.webp" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/png" href="media/taimei-seal.png" />
+  <link rel="apple-touch-icon" href="media/taimei-seal.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,500;1,400&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Noto+Sans+TC:wght@400;500&family=Noto+Serif+TC:wght@500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="shell">
+    <!-- Left Index Rail (Desktop) / Compact Sticky Header (Mobile) -->
+    <aside class="rail" aria-label="Archive navigation">
+      <div class="rail-brand">
+        <a href="#opening" class="brand-lockup">
+          <img src="media/taimei-seal.png" alt="Tai Mei vermilion seal" class="brand-seal" width="38" height="38" />
+          <div>
+            <div class="brand-title">TAI MEI <span class="brand-zh">台妹</span></div>
+            <div class="brand-tagline">La Tai Mei, La Resistance</div>
+          </div>
+        </a>
+      </div>
+
+      <nav class="rail-nav" id="rail-nav" aria-label="Sections"></nav>
+
+      <div class="rail-controls">
+        <button type="button" id="lang-toggle" class="ctrl-btn" aria-label="Switch language">繁中</button>
+        <button type="button" id="theme-toggle" class="ctrl-btn" aria-label="Switch lighting mode">Darkroom</button>
+      </div>
+
+      <div class="rail-meta">
+        <div class="meta-line"><span>LOC</span><span>24.95°N · TAIWAN</span></div>
+        <div class="meta-line"><span>TZ</span><a href="https://objkt.com/users/tz1LYcURpgZx9pnfUngiu1E6HMVUjvwSvDq7" target="_blank" rel="noreferrer">tz1LYc…Dq7 ↗</a></div>
+        <div class="meta-line"><span>IG</span><a href="https://www.instagram.com/taimei_886/" target="_blank" rel="noreferrer">@taimei_886 ↗</a></div>
+      </div>
+    </aside>
+
+    <!-- Main Exhibition Column -->
+    <main class="stage">
+      <!-- 00 / Opening -->
+      <section id="opening" class="band opening">
+        <div class="opening-grid">
+          <div class="opening-copy">
+            <p class="eyebrow">00 / ARCHIVE · 2021—2026</p>
+            <h1 class="display-title">
+              TAI MEI
+              <span class="display-zh">台妹</span>
+            </h1>
+            <p class="display-tagline">La Tai Mei, La Resistance</p>
+            <p class="opening-lead" id="opening-lead"></p>
+
+            <div class="status-ledger" id="status-ledger"></div>
+          </div>
+
+          <figure class="opening-plate">
+            <button type="button" class="plate-trigger" data-open-work="paradox" aria-label="Inspect Paradox full screen">
+              <img src="media/paradox.webp" alt="Paradox (2025) by Tai Mei — twelve-panel pixelated ID photograph" class="pixel-crisp" />
+            </button>
+            <figcaption class="plate-caption">
+              <span>Paradox · 2025</span>
+              <button type="button" class="inline-inspect" data-open-work="paradox" id="hero-inspect-btn">Inspect resolution ↗</button>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- 01 / Works -->
+      <section id="works" class="band">
+        <header class="band-head">
+          <div>
+            <p class="eyebrow">01 / WORKS</p>
+            <h2 class="section-title" id="works-heading">Selected Works</h2>
+          </div>
+          <p class="band-hint" id="works-hint"></p>
+        </header>
+
+        <div class="filter-bar" id="filter-bar" role="tablist" aria-label="Artwork series"></div>
+        <p class="series-preface" id="series-preface" hidden></p>
+
+        <div class="works-wall" id="works-wall"></div>
+      </section>
+
+      <!-- 02 / Exhibitions & Talks -->
+      <section id="exhibitions" class="band">
+        <header class="band-head">
+          <div>
+            <p class="eyebrow">02 / CV &amp; RECORD</p>
+            <h2 class="section-title" id="exhibitions-heading">Exhibitions &amp; Talks</h2>
+          </div>
+        </header>
+
+        <div class="exhibition-ledger" id="exhibition-ledger"></div>
+
+        <div class="doc-block">
+          <p class="eyebrow doc-eyebrow" id="doc-heading">Field &amp; Exhibition Plates</p>
+          <div class="doc-grid" id="doc-grid"></div>
+        </div>
+      </section>
+
+      <!-- 03 / Practice -->
+      <section id="practice" class="band">
+        <header class="band-head">
+          <div>
+            <p class="eyebrow">03 / NOTES</p>
+            <h2 class="section-title" id="practice-heading">Practice &amp; Notes</h2>
+          </div>
+        </header>
+
+        <div class="practice-columns" id="practice-columns"></div>
+      </section>
+
+      <!-- 04 / Archive & Links -->
+      <section id="archive" class="band archive-band">
+        <header class="band-head">
+          <div>
+            <p class="eyebrow">04 / DIRECTORY</p>
+            <h2 class="section-title" id="archive-heading">Archive &amp; Links</h2>
+          </div>
+        </header>
+
+        <div class="links-grid">
+          <a class="dir-link" href="https://objkt.com/users/tz1LYcURpgZx9pnfUngiu1E6HMVUjvwSvDq7" target="_blank" rel="noreferrer">
+            <span class="dir-key">OBJKT</span>
+            <span class="dir-val">tz1LYcURpgZx9pnfUngiu1E6HMVUjvwSvDq7</span>
+            <span class="dir-arrow">↗</span>
+          </a>
+          <a class="dir-link" href="https://www.instagram.com/taimei_886/" target="_blank" rel="noreferrer">
+            <span class="dir-key">INSTAGRAM</span>
+            <span class="dir-val">@taimei_886</span>
+            <span class="dir-arrow">↗</span>
+          </a>
+          <a class="dir-link" href="https://x.com/taimei_886" target="_blank" rel="noreferrer">
+            <span class="dir-key">X / TWITTER</span>
+            <span class="dir-val">@taimei_886</span>
+            <span class="dir-arrow">↗</span>
+          </a>
+          <a class="dir-link" href="https://substack.com/@taimei886" target="_blank" rel="noreferrer">
+            <span class="dir-key">SUBSTACK</span>
+            <span class="dir-val">@taimei886 — About Tai Mei</span>
+            <span class="dir-arrow">↗</span>
+          </a>
+          <a class="dir-link" href="https://objkt.com/curations/objkt/tai-mei's-guide-to-the-glitch-galaxy-b9f8b5f4" target="_blank" rel="noreferrer">
+            <span class="dir-key">NTU CURATION</span>
+            <span class="dir-val">Tai Mei's Guide to the Glitch Galaxy</span>
+            <span class="dir-arrow">↗</span>
+          </a>
+          <a class="dir-link" href="https://glitch.school/" target="_blank" rel="noreferrer">
+            <span class="dir-key">GLITCH.SCHOOL</span>
+            <span class="dir-val">The Spirit of Glitch: Tai Mei (jonCates reader)</span>
+            <span class="dir-arrow">↗</span>
+          </a>
+          <a class="dir-link" href="https://gdaptw.org/" target="_blank" rel="noreferrer">
+            <span class="dir-key">GDAP</span>
+            <span class="dir-val">Supervisor · Generative &amp; Digital Art Association of Taiwan</span>
+            <span class="dir-arrow">↗</span>
+          </a>
+        </div>
+
+        <div class="collections-wrap">
+          <div class="collections-head">
+            <p class="eyebrow" id="collections-heading">On-Chain Collections (Tezos / Objkt)</p>
+            <button type="button" class="ctrl-btn" id="collections-toggle">Show all 18 collections</button>
+          </div>
+          <div class="collections-grid" id="collections-grid"></div>
+        </div>
+
+        <footer class="colophon">
+          <span>TAI MEI · 台妹 · La Tai Mei, La Resistance</span>
+          <span>Taiwan · taimei886.tw</span>
+        </footer>
+      </section>
+    </main>
+  </div>
+
+  <!-- Archival Inspection Lightbox + Closer-to-Resolution Pixel Loupe -->
+  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-labelledby="lb-title">
+    <div class="lb-topbar">
+      <div class="lb-counter" id="lb-counter">01 / 20</div>
+      <div class="lb-actions">
+        <button type="button" class="lb-btn" id="lb-loupe-btn">Pixel loupe</button>
+        <button type="button" class="lb-btn" id="lb-note-btn">Series note</button>
+        <a class="lb-btn" id="lb-objkt-link" href="#" target="_blank" rel="noreferrer" hidden>View on Objkt ↗</a>
+        <button type="button" class="lb-btn lb-nav-btn" id="lb-prev" aria-label="Previous work">←</button>
+        <button type="button" class="lb-btn lb-nav-btn" id="lb-next" aria-label="Next work">→</button>
+        <button type="button" class="lb-btn lb-close" id="lb-close" aria-label="Close viewer">✕</button>
+      </div>
+    </div>
+
+    <div class="lb-viewport" id="lb-viewport">
+      <div class="lb-media-wrap" id="lb-media-wrap"></div>
+      <div class="lb-loupe" id="lb-loupe" hidden aria-hidden="true"></div>
+    </div>
+
+    <div class="lb-footer">
+      <div class="lb-title-row">
+        <h3 class="lb-title" id="lb-title"></h3>
+        <span class="lb-meta" id="lb-meta"></span>
+      </div>
+      <p class="lb-note" id="lb-note" hidden></p>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
