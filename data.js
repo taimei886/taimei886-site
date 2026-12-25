@@ -52,7 +52,7 @@ window.TAIMEI_ARCHIVE.UI_COPY = {
       { id: "photo-origin", label: "La Tai Mei (Photo)" }
     ],
     seriesNotes: {
-      "glitch-narrative": "Portraits and standardized ID photographs decompressed in Processing. Beginning in the space between the pixel and the state photo.",
+      "glitch-narrative": "Portraits and standardized ID photographs decompressed in Processing—sparked by the Eight Worldly Dharmas commission (Absurdiety) and developed into The Void Sanctuary series.",
       "glitch-temple": "Taiwanese temple photography routed through code and Glitch Temple—treating temple noise, door gods, and hell halls as a permissionless street gallery.",
       "broken-pixel": "An intimate space with digital disruption: generative code loops, dithered structures, and deadpan experiments.",
       "typo": "Three hands keeping their accidents: calligraphy written with real brush and ink by a 3D printer (Almost Human & Buddy), scanned and glitched in Glitch Temple by Tai Mei.",
@@ -99,7 +99,7 @@ window.TAIMEI_ARCHIVE.UI_COPY = {
       { id: "photo-origin", label: "台妹攝影原點" }
     ],
     seriesNotes: {
-      "glitch-narrative": "從證件照與台灣人物肖像出發，透過 Processing 解壓縮被標準化的影像，在像素的空隙中尋找庇護所。",
+      "glitch-narrative": "從標準證件照與人物肖像出發，透過 Processing 解壓縮影像；起源於八風（世間八法）委託創作，延伸發展出《空隙庇護所》系列。",
       "glitch-temple": "將台灣廟宇、門神與麻豆代天府十八地獄場景輸入程式與故障神廟工具，延續台灣廟口無需許可的街頭美術館精神。",
       "broken-pixel": "與數位干擾共處的私密閱讀空間：生成式程式碼、像素抖動與帶點荒謬冷幽默的動態實驗。",
       "typo": "三雙手各自保留意外：3D 列印機握著真毛筆與墨水寫字（Almost Human 與 Buddy），掃描後由台妹送進 Glitch Temple 故障轉化。",
@@ -229,6 +229,77 @@ window.TAIMEI_ARCHIVE.WORKS = [
       zh: "資訊時代的死亡提醒（Memento Mori）。一個被量化的自我，從可掃描的商品一步步退成損毀資料的生命週期。"
     },
     objktUrl: "https://objkt.com/tokens/KT1VTYatCWzec7r47EPaFRjdfg1cwB2RFnVx/31"
+  },
+  {
+    id: "the-void-sanctuary",
+    series: "glitch-narrative",
+    seriesLabel: { en: "Glitch Narrative", zh: "渾沌敘事" },
+    title: { en: "The Void Sanctuary", zh: "空隙庇護所" },
+    year: "2025",
+    type: "image",
+    src: "media/void-sanctuary-portrait.webp",
+    aspect: "square",
+    ratio: 1.0,
+    featured: true,
+    medium: { en: "ID photograph & 1-bit dithering in Processing · 6000 × 6000 px · 1/1 (#21)", zh: "證件照與 Processing 單色像素抖動 · 6000 × 6000 px · 1/1（#21）" },
+    note: {
+      en: "Anchor work of The Void Sanctuary series, sparked by the Eight Worldly Dharmas commission (Absurdiety). The standardized state ID photo decompressed into an open 1-bit pixel field.",
+      zh: "《空隙庇護所》系列核心作品，源起於八風（Absurdiety）委託創作。將標準證件照解壓縮為開放的單色像素場域。"
+    },
+    objktUrl: "https://objkt.com/tokens/KT1VTYatCWzec7r47EPaFRjdfg1cwB2RFnVx/21"
+  },
+  {
+    id: "not-screaming-just-rendering",
+    series: "glitch-narrative",
+    seriesLabel: { en: "Glitch Narrative", zh: "渾沌敘事" },
+    title: { en: "Not screaming, just rendering", zh: "沒有尖叫，只是在渲染" },
+    year: "2025",
+    type: "video",
+    src: "media/loop-not-screaming.mp4",
+    aspect: "portrait",
+    ratio: 0.786,
+    featured: true,
+    medium: { en: "Looping motion · ID photo & Processing · 787 × 1000 px, 25 fps (#32)", zh: "循環動態 · 證件照與 Processing · 787 × 1000 px，25 fps（#32）" },
+    note: {
+      en: "The Void Sanctuary portrait pushed into continuous RGB scanline drift.",
+      zh: "《空隙庇護所》肖像進入持續偏移的 RGB 掃描線動態循環。"
+    },
+    objktUrl: "https://objkt.com/tokens/KT1VTYatCWzec7r47EPaFRjdfg1cwB2RFnVx/32"
+  },
+  {
+    id: "void-sanctuary-red-matrix",
+    series: "glitch-narrative",
+    seriesLabel: { en: "Glitch Narrative", zh: "渾沌敘事" },
+    title: { en: "Void Sanctuary — Red Overprint", zh: "空隙庇護所 — 朱紅疊印" },
+    year: "2025",
+    type: "image",
+    src: "media/void-sanctuary-red-matrix.webp",
+    aspect: "portrait",
+    ratio: 0.6665,
+    featured: false,
+    medium: { en: "ID photograph, Processing, Illustrator · Void Sanctuary study", zh: "證件照、Processing、Illustrator ·《空隙庇護所》研究稿" },
+    note: {
+      en: "Double-overlaid cobalt and vermilion matrix from The Void Sanctuary archive, colliding portrait frames, barcodes, and pixel skulls.",
+      zh: "《空隙庇護所》檔案中的鈷藍與朱紅雙層疊印矩陣，讓肖像、條碼與像素骷髏正面交錯。"
+    },
+    objktUrl: "https://objkt.com/collections/KT1VTYatCWzec7r47EPaFRjdfg1cwB2RFnVx"
+  },
+  {
+    id: "void-sanctuary-id-source",
+    series: "glitch-narrative",
+    seriesLabel: { en: "Glitch Narrative", zh: "渾沌敘事" },
+    title: { en: "Standardized ID Photo (Source)", zh: "標準證件照（原始母片）" },
+    year: "2025",
+    type: "image",
+    src: "media/void-sanctuary-id-source.webp",
+    aspect: "portrait",
+    ratio: 0.787,
+    featured: false,
+    medium: { en: "Standardized Taiwanese ID photograph · Source image for The Void Sanctuary & Paradox", zh: "標準台灣證件照 ·《空隙庇護所》與《Paradox》原始母片" },
+    note: {
+      en: "The un-glitched starting frame—the compressed state format that Paradox and The Void Sanctuary decompress.",
+      zh: "尚未故障化的起點畫面——《Paradox》與《空隙庇護所》試圖解壓縮的標準證件格式。"
+    }
   },
   {
     id: "crooked-character",
