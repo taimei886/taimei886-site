@@ -369,6 +369,7 @@ window.TAIMEI_ARCHIVE.WORKS = [
     ratio: 1.0,
     featured: true,
     medium: { en: "ID photograph & Processing · 6000 × 6000 px · 1/1 (#21)", zh: "證件照與 Processing · 6000 × 6000 px · 1/1（#21）" },
+    exhibited: { en: "Exhibited at Huashan 1914 Creative Park — The Tear Between Images (2026)", zh: "展出於華山 1914 文化創意產業園區《影像之間的裂隙》（2026）" },
     note: {
       en: "Opening work of the six-piece Void Sanctuary mini-series, sparked by Memento Mori_Gain&Loss (Absurdharma #3).",
       zh: "六件組《空隙庇護所》迷你系列首件作品，起源於《Memento Mori_Gain&Loss》（Absurdharma #3）。"
