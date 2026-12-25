@@ -52,7 +52,7 @@ window.TAIMEI_ARCHIVE.UI_COPY = {
       { id: "photo-origin", label: "La Tai Mei (Photo)" }
     ],
     seriesNotes: {
-      "glitch-narrative": "Portraits and standardized ID photographs decompressed in Processing—sparked by the Eight Worldly Dharmas commission (Absurdiety) and developed into The Void Sanctuary series.",
+      "glitch-narrative": "Portraits and standardized ID photographs decompressed in Processing—sparked by Memento Mori_Gain&Loss (Absurdharma #3) and developed into The Void Sanctuary series.",
       "glitch-temple": "Taiwanese temple photography routed through code and Glitch Temple—treating temple noise, door gods, and hell halls as a permissionless street gallery.",
       "broken-pixel": "An intimate space with digital disruption: generative code loops, dithered structures, and deadpan experiments.",
       "typo": "Three hands keeping their accidents: calligraphy written with real brush and ink by a 3D printer (Almost Human & Buddy), scanned and glitched in Glitch Temple by Tai Mei.",
@@ -99,7 +99,7 @@ window.TAIMEI_ARCHIVE.UI_COPY = {
       { id: "photo-origin", label: "台妹攝影原點" }
     ],
     seriesNotes: {
-      "glitch-narrative": "從標準證件照與人物肖像出發，透過 Processing 解壓縮影像；起源於八風（世間八法）委託創作，延伸發展出《空隙庇護所》系列。",
+      "glitch-narrative": "從標準證件照與人物肖像出發，透過 Processing 解壓縮影像；起源於《Memento Mori_Gain&Loss》（Absurdharma #3），延伸發展出《空隙庇護所》系列。",
       "glitch-temple": "將台灣廟宇、門神與麻豆代天府十八地獄場景輸入程式與故障神廟工具，延續台灣廟口無需許可的街頭美術館精神。",
       "broken-pixel": "與數位干擾共處的私密閱讀空間：生成式程式碼、像素抖動與帶點荒謬冷幽默的動態實驗。",
       "typo": "三雙手各自保留意外：3D 列印機握著真毛筆與墨水寫字（Almost Human 與 Buddy），掃描後由台妹送進 Glitch Temple 故障轉化。",
@@ -370,8 +370,8 @@ window.TAIMEI_ARCHIVE.WORKS = [
     featured: true,
     medium: { en: "ID photograph & Processing · 6000 × 6000 px · 1/1 (#21)", zh: "證件照與 Processing · 6000 × 6000 px · 1/1（#21）" },
     note: {
-      en: "Opening work of the six-piece Void Sanctuary mini-series, sparked by the Eight Worldly Dharmas commission (Absurdiety).",
-      zh: "六件組《空隙庇護所》迷你系列首件作品，源起於八風（Absurdiety）委託創作。"
+      en: "Opening work of the six-piece Void Sanctuary mini-series, sparked by Memento Mori_Gain&Loss (Absurdharma #3).",
+      zh: "六件組《空隙庇護所》迷你系列首件作品，起源於《Memento Mori_Gain&Loss》（Absurdharma #3）。"
     },
     objktUrl: "https://objkt.com/tokens/KT1VTYatCWzec7r47EPaFRjdfg1cwB2RFnVx/21"
   },
