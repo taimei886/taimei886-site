@@ -436,7 +436,7 @@
       $("#vs-grid-4").innerHTML = OFFSHOOTS.map((w, i) => {
         const idx = CORE_WORKS.length + ORIGIN_ITEMS.length + i;
         const media = w.type === "video"
-          ? `<video src="${w.src}" autoplay loop muted playsinline preload="metadata"></video>`
+          ? `<video src="${w.src}" poster="${w.src.replace(/\.mp4$/, "-poster.webp")}" autoplay loop muted playsinline preload="auto"></video>`
           : `<img src="${w.src}" alt="${w.title[state.lang]}" loading="lazy" />`;
         return `
           <figure class="vs-item">

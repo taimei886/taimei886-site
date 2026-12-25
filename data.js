@@ -34,7 +34,7 @@ window.TAIMEI_ARCHIVE.UI_COPY = {
     ],
     themeLight: "Gallery",
     themeDark: "Darkroom",
-    lead: "Taiwanese artist working across photography, open-source code, and generative tools. Interrupting compressed images to un-break identity.",
+    lead: "Taiwanese glitch artist working with photography, code, and custom tools—using error and noise to pull identity out of fixed frames.",
     statusRows: [
       { key: "NOW · 2026–27", val: "/'FU:BAR/ 2k26 — Closer to Resolution (Zagreb · Brussels · Pittsburgh)" },
       { key: "SCREENING · 2026", val: "Huashan 1914 — The Tear Between Images (Taipei Dual-LED)" },
@@ -81,7 +81,7 @@ window.TAIMEI_ARCHIVE.UI_COPY = {
     ],
     themeLight: "白牆",
     themeDark: "暗房",
-    lead: "台灣數位藝術家，創作橫跨攝影、開源程式與生成工具。干擾被壓縮的圖像，還原不被單一格式定義的身份。",
+    lead: "台灣故障藝術家，以攝影、程式碼與自製工具創作——藉錯誤與雜訊，把身份從單一框架裡解放出來。",
     statusRows: [
       { key: "進行中 · 2026–27", val: "/'FU:BAR/ 2k26 — Closer to Resolution（札格瑞布 · 布魯塞爾 · 匹茲堡）" },
       { key: "展出 · 2026", val: "華山 1914 —《影像之間的裂隙》雙 LED 同步放映（台北）" },
@@ -141,40 +141,41 @@ window.TAIMEI_ARCHIVE.WORKS = [
     objktUrl: "https://objkt.com/tokens/KT1VTYatCWzec7r47EPaFRjdfg1cwB2RFnVx/23"
   },
   {
-    id: "water-still-running",
-    series: "broken-pixel",
-    seriesLabel: { en: "Broken Pixel Reading Room", zh: "破碎像素閱讀室" },
-    title: { en: "Water Still Running", zh: "水還在流" },
-    year: "2026",
-    type: "video",
-    src: "media/loop-water-still-running.mp4",
-    aspect: "portrait",
-    ratio: 0.6667,
+    id: "absurdharma-two-way-paradox",
+    series: "glitch-narrative",
+    seriesLabel: { en: "Absurdharma", zh: "Absurdharma" },
+    title: { en: "The Two Way Paradox_Fame&Disgrace", zh: "The Two Way Paradox_Fame&Disgrace" },
+    year: "2025",
+    type: "image",
+    src: "media/absurdharma-2.webp",
+    aspect: "landscape",
+    ratio: 1.5,
     featured: true,
-    medium: { en: "Motion · Glitch Temple · 1/1 (#145)", zh: "動態 · Glitch Temple · 1/1（#145）" },
+    medium: { en: "Stable Diffusion, Flux & Processing · 6000 × 4000 px, 1/1 (#2)", zh: "Stable Diffusion、Flux 與 Processing · 6000 × 4000 px，1/1（#2）" },
+    exhibited: { en: "Exhibited in Art on Tezos Berlin — TzAR: Pixels on Tezos (Nov 2025)", zh: "展出於 Art on Tezos 柏林展 — TzAR: Pixels on Tezos（2025 年 11 月）" },
     note: {
-      en: "An octagonal garden window that never finishes loading.",
-      zh: "一扇一直還在載入的八角窗。"
+      en: "A paradox labyrinth: the core illusion is that any of it is progress—that gaining height is a victory, or losing it is a defeat. In life, every ascent may be the start of a fall, and every fall is a potential trigger for a new climb.",
+      zh: "一座悖論迷宮：核心幻覺在於把高低當成前進——爬高未必是勝利，墜落也未必是失敗。每一次攀升都可能是墜落的起點，每一次跌落也可能是下一次攀爬的契機。"
     },
-    objktUrl: "https://objkt.com/tokens/KT1EcCZ6sD2fHp2sHDC6VMenc8ybeXNZWedU/145"
+    objktUrl: "https://objkt.com/tokens/KT1M24aWkeJP6diyWoW4DoPFEKAC1ofvqmb2/2"
   },
   {
-    id: "do-not-interrupt-deity",
-    series: "glitch-temple",
-    seriesLabel: { en: "Glitch Temple", zh: "故障神廟" },
-    title: { en: "Do Not Interrupt the Deity", zh: "請勿打擾神明" },
+    id: "solid-a-moment-ago",
+    series: "glitch-narrative",
+    seriesLabel: { en: "Glitch Narrative", zh: "渾沌敘事" },
+    title: { en: "I Was Solid a Moment Ago", zh: "I Was Solid a Moment Ago" },
     year: "2026",
-    type: "image",
-    src: "media/do-not-interrupt-deity.webp",
+    type: "video",
+    src: "media/loop-solid-a-moment-ago.mp4",
     aspect: "landscape",
-    ratio: 1.4995,
+    ratio: 1.5,
     featured: true,
-    medium: { en: "Temple photograph & Glitch Temple · Minted on Objkt (#28)", zh: "台灣廟宇攝影與 Glitch Temple · Objkt #28" },
+    medium: { en: "Generative art in Processing, from a digital photograph · 1800 × 1200, ed. 6 (#40)", zh: "數位攝影與 Processing 生成動態 · 1800 × 1200，版數 6（#40）" },
     note: {
-      en: "Gilded temple sculpture broken into dithered color blocks inside Glitch Temple.",
-      zh: "台灣廟宇神像在 Glitch Temple 裡拆解成抖動色塊，金漆與雕飾仍在雜訊裡發光。"
+      en: "A figure breaking into vertical teal pixel tides, 61 frames at 25fps.",
+      zh: "人物在 25fps、61 格動態中逐步消散成垂直青色像素浪潮。"
     },
-    objktUrl: "https://objkt.com/tokens/KT1G4mz8Jv7PGqQiZM38g6AaRVziZ6ydM8FJ/28"
+    objktUrl: "https://objkt.com/tokens/KT1VTYatCWzec7r47EPaFRjdfg1cwB2RFnVx/40"
   },
   {
     id: "bolt-from-the-blue",
@@ -195,22 +196,58 @@ window.TAIMEI_ARCHIVE.WORKS = [
     objktUrl: "https://objkt.com/tokens/KT1VTYatCWzec7r47EPaFRjdfg1cwB2RFnVx/48"
   },
   {
-    id: "solid-a-moment-ago",
+    id: "do-not-interrupt-deity",
+    series: "glitch-temple",
+    seriesLabel: { en: "Glitch Temple", zh: "故障神廟" },
+    title: { en: "Do Not Interrupt the Deity", zh: "請勿打擾神明" },
+    year: "2026",
+    type: "image",
+    src: "media/do-not-interrupt-deity.webp",
+    aspect: "landscape",
+    ratio: 1.4995,
+    featured: true,
+    medium: { en: "Temple photograph & Glitch Temple · Minted on Objkt (#28)", zh: "台灣廟宇攝影與 Glitch Temple · Objkt #28" },
+    note: {
+      en: "Gilded temple sculpture broken into dithered color blocks inside Glitch Temple.",
+      zh: "台灣廟宇神像在 Glitch Temple 裡拆解成抖動色塊，金漆與雕飾仍在雜訊裡發光。"
+    },
+    objktUrl: "https://objkt.com/tokens/KT1G4mz8Jv7PGqQiZM38g6AaRVziZ6ydM8FJ/28"
+  },
+  {
+    id: "not-screaming-just-rendering",
     series: "glitch-narrative",
     seriesLabel: { en: "Glitch Narrative", zh: "渾沌敘事" },
-    title: { en: "I Was Solid a Moment Ago", zh: "I Was Solid a Moment Ago" },
+    title: { en: "Not screaming, just rendering", zh: "沒有尖叫，只是在渲染" },
+    year: "2025",
+    type: "video",
+    src: "media/loop-not-screaming.mp4",
+    aspect: "portrait",
+    ratio: 0.786,
+    featured: true,
+    medium: { en: "Motion · ID photo & Processing · 787 × 1000 px, 25 fps (#32)", zh: "動態 · 證件照與 Processing · 787 × 1000 px，25 fps（#32）" },
+    note: {
+      en: "The Void Sanctuary portrait pushed into continuous RGB scanline drift.",
+      zh: "《空隙庇護所》肖像進入持續偏移的 RGB 掃描線動態循環。"
+    },
+    objktUrl: "https://objkt.com/tokens/KT1VTYatCWzec7r47EPaFRjdfg1cwB2RFnVx/32"
+  },
+  {
+    id: "keep-monkey-out",
+    series: "glitch-temple",
+    seriesLabel: { en: "Glitch Temple", zh: "故障神廟" },
+    title: { en: "Keep monkey out of heaven", zh: "Keep monkey out of heaven" },
     year: "2026",
     type: "video",
-    src: "media/loop-solid-a-moment-ago.mp4",
+    src: "media/loop-keep-monkey-out.mp4",
     aspect: "landscape",
     ratio: 1.5,
     featured: true,
-    medium: { en: "Generative art in Processing, from a digital photograph · 1800 × 1200, ed. 6 (#40)", zh: "數位攝影與 Processing 生成動態 · 1800 × 1200，版數 6（#40）" },
+    medium: { en: "Madou Daitian Temple heaven scenes & Glitch Temple · 1800 × 1200, ed. 7 (#33)", zh: "麻豆代天府天堂景與 Glitch Temple · 1800 × 1200，版數 7（#33）" },
     note: {
-      en: "A figure breaking into vertical teal pixel tides, 61 frames at 25fps.",
-      zh: "人物在 25fps、61 格動態中逐步消散成垂直青色像素浪潮。"
+      en: "South Heavenly Gate (Nantianmen) photographed in Madou Daitian Temple's heaven scenes and transformed through Glitch Temple.",
+      zh: "攝於麻豆代天府天堂景的南天門，經由 Glitch Temple 轉化：孫悟空大鬧天宮的界線，後來成了取經路上來去自如的旋轉門。"
     },
-    objktUrl: "https://objkt.com/tokens/KT1VTYatCWzec7r47EPaFRjdfg1cwB2RFnVx/40"
+    objktUrl: "https://objkt.com/tokens/KT1G4mz8Jv7PGqQiZM38g6AaRVziZ6ydM8FJ/33"
   },
   {
     id: "afterlife-continued",
@@ -249,58 +286,22 @@ window.TAIMEI_ARCHIVE.WORKS = [
     objktUrl: "https://objkt.com/tokens/KT1VTYatCWzec7r47EPaFRjdfg1cwB2RFnVx/21"
   },
   {
-    id: "pong-keep-moving",
-    series: "broken-pixel",
-    seriesLabel: { en: "Broken Pixel Reading Room", zh: "破碎像素閱讀室" },
-    title: { en: "Pong! Keep Moving", zh: "碰！繼續走" },
-    year: "2026",
-    type: "video",
-    src: "media/loop-pong-keep-moving.mp4",
-    aspect: "landscape",
-    ratio: 1.25,
-    featured: true,
-    medium: { en: "Motion · Glitch Temple · 1/1 (#149)", zh: "動態 · Glitch Temple · 1/1（#149）" },
-    note: {
-      en: "Called pong on the run.",
-      zh: "紅中碰了繼續走，沒空上桌。"
-    },
-    objktUrl: "https://objkt.com/tokens/KT1EcCZ6sD2fHp2sHDC6VMenc8ybeXNZWedU/149"
-  },
-  {
-    id: "keep-monkey-out",
+    id: "two-factor-auth",
     series: "glitch-temple",
     seriesLabel: { en: "Glitch Temple", zh: "故障神廟" },
-    title: { en: "Keep monkey out of heaven", zh: "Keep monkey out of heaven" },
+    title: { en: "Two-Factor Authentication", zh: "雙重驗證" },
     year: "2026",
     type: "video",
-    src: "media/loop-keep-monkey-out.mp4",
+    src: "media/loop-two-factor-auth.mp4",
     aspect: "landscape",
-    ratio: 1.5,
+    ratio: 1.3333,
     featured: true,
-    medium: { en: "Madou Daitian Temple heaven scenes & Glitch Temple · 1800 × 1200, ed. 7 (#33)", zh: "麻豆代天府天堂景與 Glitch Temple · 1800 × 1200，版數 7（#33）" },
+    medium: { en: "Motion · Taiwanese Door Gods & Glitch Temple", zh: "動態 · 台灣門神與 Glitch Temple" },
     note: {
-      en: "South Heavenly Gate (Nantianmen) photographed in Madou Daitian Temple's heaven scenes and transformed through Glitch Temple.",
-      zh: "攝於麻豆代天府天堂景的南天門，經由 Glitch Temple 轉化：孫悟空大鬧天宮的界線，後來成了取經路上來去自如的旋轉門。"
+      en: "Taiwanese Door Gods (門神), still screening visitors at the temple gate in RGB static.",
+      zh: "台灣門神，還在廟口用 RGB 雜訊做雙重驗證。"
     },
-    objktUrl: "https://objkt.com/tokens/KT1G4mz8Jv7PGqQiZM38g6AaRVziZ6ydM8FJ/33"
-  },
-  {
-    id: "serenity",
-    series: "glitch-temple",
-    seriesLabel: { en: "Glitch Temple", zh: "故障神廟" },
-    title: { en: "Serenity", zh: "Serenity" },
-    year: "2024",
-    type: "image",
-    src: "media/serenity.webp",
-    aspect: "landscape",
-    ratio: 1.5,
-    featured: true,
-    medium: { en: "Temple photograph & Processing · 6000 × 4000 px, 1/1 (#1)", zh: "台灣廟宇攝影與 Processing · 6000 × 4000 px，1/1（#1）" },
-    note: {
-      en: "The first work in Glitch Temple (2024): traditional Taiwanese temple beam architecture stretched into horizontal strata of turquoise, gold, and vermilion.",
-      zh: "《故障神廟》系列第一件作品（2024）：傳統台灣廟宇樑柱與彩繪在演算法裡延展成青綠、金黃與朱紅的橫向層理。"
-    },
-    objktUrl: "https://objkt.com/tokens/KT1G4mz8Jv7PGqQiZM38g6AaRVziZ6ydM8FJ/1"
+    objktUrl: "https://objkt.com/collections/KT1G4mz8Jv7PGqQiZM38g6AaRVziZ6ydM8FJ"
   },
   {
     id: "end-less",
@@ -322,76 +323,22 @@ window.TAIMEI_ARCHIVE.WORKS = [
     objktUrl: "https://objkt.com/collections/KT1M5qoW3RVRWGe1HyCd3EDdJGqJjDnv7wJz"
   },
   {
-    id: "not-screaming-just-rendering",
-    series: "glitch-narrative",
-    seriesLabel: { en: "Glitch Narrative", zh: "渾沌敘事" },
-    title: { en: "Not screaming, just rendering", zh: "沒有尖叫，只是在渲染" },
-    year: "2025",
-    type: "video",
-    src: "media/loop-not-screaming.mp4",
-    aspect: "portrait",
-    ratio: 0.786,
-    featured: true,
-    medium: { en: "Motion · ID photo & Processing · 787 × 1000 px, 25 fps (#32)", zh: "動態 · 證件照與 Processing · 787 × 1000 px，25 fps（#32）" },
-    note: {
-      en: "The Void Sanctuary portrait pushed into continuous RGB scanline drift.",
-      zh: "《空隙庇護所》肖像進入持續偏移的 RGB 掃描線動態循環。"
-    },
-    objktUrl: "https://objkt.com/tokens/KT1VTYatCWzec7r47EPaFRjdfg1cwB2RFnVx/32"
-  },
-  {
-    id: "two-factor-auth",
+    id: "serenity",
     series: "glitch-temple",
     seriesLabel: { en: "Glitch Temple", zh: "故障神廟" },
-    title: { en: "Two-Factor Authentication", zh: "雙重驗證" },
-    year: "2026",
-    type: "video",
-    src: "media/loop-two-factor-auth.mp4",
-    aspect: "landscape",
-    ratio: 1.3333,
-    featured: true,
-    medium: { en: "Motion · Taiwanese Door Gods & Glitch Temple", zh: "動態 · 台灣門神與 Glitch Temple" },
-    note: {
-      en: "Taiwanese Door Gods (門神), still screening visitors at the temple gate in RGB static.",
-      zh: "台灣門神，還在廟口用 RGB 雜訊做雙重驗證。"
-    },
-    objktUrl: "https://objkt.com/collections/KT1G4mz8Jv7PGqQiZM38g6AaRVziZ6ydM8FJ"
-  },
-  {
-    id: "wukong-power-grid",
-    series: "glitch-temple",
-    seriesLabel: { en: "Glitch Temple", zh: "故障神廟" },
-    title: { en: "Wukong Ate the Power Grid", zh: "悟空吃掉了電網" },
-    year: "2026",
-    type: "video",
-    src: "media/loop-wukong-power-grid.mp4",
+    title: { en: "Serenity", zh: "Serenity" },
+    year: "2024",
+    type: "image",
+    src: "media/serenity.webp",
     aspect: "landscape",
     ratio: 1.5,
     featured: true,
-    medium: { en: "Motion · Madou Daitian Temple & Glitch Temple (#34)", zh: "動態 · 麻豆代天府天堂景與 Glitch Temple（#34）" },
+    medium: { en: "Temple photograph & Processing · 6000 × 4000 px, 1/1 (#1)", zh: "台灣廟宇攝影與 Processing · 6000 × 4000 px，1/1（#1）" },
     note: {
-      en: "South Heavenly Gate photographed inside Madou Daitian Temple's Heaven hall and bent through Glitch Temple.",
-      zh: "拍攝於麻豆代天府天堂景的南天門，經由 Glitch Temple 轉譯為不斷跳動的電網動態。"
+      en: "The first work in Glitch Temple (2024): traditional Taiwanese temple beam architecture stretched into horizontal strata of turquoise, gold, and vermilion.",
+      zh: "《故障神廟》系列第一件作品（2024）：傳統台灣廟宇樑柱與彩繪在演算法裡延展成青綠、金黃與朱紅的橫向層理。"
     },
-    objktUrl: "https://objkt.com/tokens/KT1G4mz8Jv7PGqQiZM38g6AaRVziZ6ydM8FJ/34"
-  },
-  {
-    id: "18th-level-144p",
-    series: "glitch-temple",
-    seriesLabel: { en: "Glitch Temple", zh: "故障神廟" },
-    title: { en: "18th Level, Buffering at 144p", zh: "十八地獄，144p 緩衝中" },
-    year: "2026",
-    type: "image",
-    src: "media/18th-level-144p.webp",
-    aspect: "landscape",
-    ratio: 1.4995,
-    featured: true,
-    medium: { en: "Temple photograph & Glitch Temple (#23)", zh: "廟宇攝影與 Glitch Temple（#23）" },
-    note: {
-      en: "Entrance to the Eighteen Levels of Hell at Madou Daitian Temple, compressed and rattled until the concrete gate turns into low-bitrate static.",
-      zh: "麻豆代天府十八地獄入口，經由低位元率般的雜訊與像素抖動重新渲染。"
-    },
-    objktUrl: "https://objkt.com/tokens/KT1G4mz8Jv7PGqQiZM38g6AaRVziZ6ydM8FJ/23"
+    objktUrl: "https://objkt.com/tokens/KT1G4mz8Jv7PGqQiZM38g6AaRVziZ6ydM8FJ/1"
   },
   {
     id: "photo-urban-whirl",
@@ -637,6 +584,19 @@ window.TAIMEI_ARCHIVE.EXHIBITIONS = [
   },
   {
     year: "2025",
+    kind: { en: "Group Exhibition", zh: "國際聯展" },
+    title: { en: "Art on Tezos Berlin — TzAR: Pixels on Tezos", zh: "Art on Tezos 柏林展 — TzAR: Pixels on Tezos" },
+    detail: {
+      en: "Community curation by Kyle Flemmer & Tezos Art Review (Nov 6–9, 2025, Berlin), featuring The Two Way Paradox_Fame&Disgrace as part of the Art on Tezos Berlin exhibition.",
+      zh: "由 Kyle Flemmer 與 Tezos Art Review 策展之社群單元（2025/11/06–11/09，德國柏林），展出《The Two Way Paradox_Fame&Disgrace》，名列 Art on Tezos Berlin 參展藝術家陣容。"
+    },
+    links: [
+      { label: { en: "Exhibition Post ↗", zh: "展覽貼文 ↗" }, url: "https://www.instagram.com/p/DQ8KIG1D3vo/" }
+    ],
+    place: { en: "Berlin, Germany", zh: "柏林，德國" }
+  },
+  {
+    year: "2025",
     kind: { en: "Guest Lecture", zh: "大學客座演講" },
     title: { en: "Tai Mei's Guide to the Glitch Galaxy (The Broken Image: Glitch)", zh: "《台妹的雜訊宇宙指南》— 崩壞的圖像：故障藝術" },
     detail: {
@@ -711,6 +671,22 @@ window.TAIMEI_ARCHIVE.DOC_PLATES = [
     ratio: 1.1765,
     title: { en: "The Tear Between Images — Screen A Excerpt", zh: "《影像之間的裂隙》— Screen A 節錄" },
     meta: { en: "Original LED projection sequence (2560 × 2176) · Huashan 1914, 2026", zh: "戶外 LED 投影原始序列節錄（2560 × 2176）· 華山 1914，2026" }
+  },
+  {
+    id: "doc-tezos-berlin-artists",
+    type: "image",
+    src: "media/doc-tezos-berlin-artists.webp",
+    ratio: 1.0,
+    title: { en: "Art on Tezos Berlin — Exhibiting Artists", zh: "Art on Tezos 柏林展 — 參展藝術家名單" },
+    meta: { en: "Berlin, Nov 6–9, 2025 · TAI MEI listed in the exhibition roster", zh: "德國柏林，2025/11/06–11/09 · TAI MEI 名列參展藝術家陣容" }
+  },
+  {
+    id: "doc-tezos-berlin-curation",
+    type: "image",
+    src: "media/doc-tezos-berlin-curation.webp",
+    ratio: 0.7085,
+    title: { en: "Art on Tezos — Community Curation (TzAR: Pixels on Tezos)", zh: "Art on Tezos — 社群策展海報（TzAR: Pixels on Tezos）" },
+    meta: { en: "Curated by Kyle Flemmer & Tezos Art Review · Berlin, Nov 2025", zh: "Kyle Flemmer 與 Tezos Art Review 策展 · 柏林，2025 年 11 月" }
   },
   {
     id: "doc-glitch-school",
